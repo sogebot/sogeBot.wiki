@@ -9,7 +9,7 @@ If you want to install and upgrade bot, check [Install and Upgrade](https://gith
 - [Points system](https://github.com/sogehige/SogeBot/wiki/Command-list#points-system)
 - [Price system](https://github.com/sogehige/SogeBot/wiki/Command-list#price-system)
 - [Songs system](https://github.com/sogehige/SogeBot/wiki/Command-list#songs-system)
-- [Miscellaneous settings and commands](https://github.com/sogehige/SogeBot/wiki/Command-list#Miscellaneous-settings-and-commands)
+- [Miscellaneous settings and commands](https://github.com/sogehige/SogeBot/wiki/Command-list#miscellaneous-settings-and-commands)
 
 ## Notes
 Currently, there isn't possible to change permissions of commands.
