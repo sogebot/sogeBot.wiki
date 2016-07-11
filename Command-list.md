@@ -6,6 +6,7 @@ If you want to install and upgrade bot, check [Install and Upgrade](https://gith
 - [Keywords system](https://github.com/sogehige/SogeBot/wiki/Command-list#keywords-system)
 - [Moderation system](https://github.com/sogehige/SogeBot/wiki/Command-list#moderation-system)
 - [Notice system](https://github.com/sogehige/SogeBot/wiki/Command-list#notice-system)
+- [Points system](https://github.com/sogehige/SogeBot/wiki/Command-list#points-system)
 
 ## Notes
 Currently, there isn't possible to change permissions of commands.
@@ -90,3 +91,49 @@ Notice system will periodically print out notices, when certain requirements are
 - !set noticeMsgReq [number]
     - default: 10
     - minimal amount of messages in chat to print notice
+
+## Points system
+### Commands | OWNER
+- !points add [username] [number]
+    - add [number] points to specified [username]
+- !points remove [username] [number]
+    - remove [number] points to specified [username]
+- !points all [number]
+    - add [number] points to all **online** users
+- !points set [username] [number]
+    - set [number] points to specified [username]
+- !points get [username]
+    - get points of [username]
+- !makeitrain [number]
+    - add maximum of [number] points to all **online** users
+
+### Commands | VIEWER
+- !points give [username] [number]
+    - viewer can give his own [number] points to another [username]
+- !points
+    - print out points of user
+
+### Settings
+- !set pointsName [pointsFormat]
+    - default as specified in lang file
+    - pointsFormat: singular|plural **OR** singular|x:multi|plural
+    - example of x:multi usage:
+        - Kredit|4:Kredity|Kreditu
+        - 1 - Kredit
+        - 2, 3, 4 - Kredity
+        - 5<= - Kreditu 
+- !set pointsResponse [response]
+    - default as specified in lang file
+    - available variables to use in response: (amount), (pointsName), (username)
+- !set pointsInterval [number]
+    - default: 10
+    - interval in minutes to give points when online
+- !set pointsPerInterval [number]
+    - default: 1
+    - how many points to give per interval when online
+- !set pointsIntervalOffline [number]
+    - default: 30
+    - interval in minutes to give points when offline
+- !set pointsPerIntervalOffline [number]
+    - default: 1
+    - how many points to give per interval when offline
