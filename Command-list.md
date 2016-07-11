@@ -8,6 +8,8 @@ If you want to install and upgrade bot, check [Install and Upgrade](https://gith
 - [Notice system](https://github.com/sogehige/SogeBot/wiki/Command-list#notice-system)
 - [Points system](https://github.com/sogehige/SogeBot/wiki/Command-list#points-system)
 - [Price system](https://github.com/sogehige/SogeBot/wiki/Command-list#price-system)
+- [Songs system](https://github.com/sogehige/SogeBot/wiki/Command-list#songs-system)
+- [Miscellaneous settings and commands](https://github.com/sogehige/SogeBot/wiki/Command-list#Miscellaneous-settings-and-commands)
 
 ## Notes
 Currently, there isn't possible to change permissions of commands.
@@ -152,3 +154,50 @@ Price system will work only when Points system is enabled! Price system will put
     - remove price of command
 - !price
     - bot will print usage of !price commands
+
+## Songs system
+### Note
+Song system will serve songrequest list and playlist on specified port in config.ini! Please set your username and password in config.ini for ytplayer as well!
+
+### Commands | OWNER
+- !skipsong
+- !bansong or !bansong [video-id]
+    - will ban current song or song specified by id and timeout user requested song
+- !unbansong [video-id]
+- !playlist add [video-id|youtube-url]
+    - add song to playlist
+- !playlist remove [video-id]
+- !playlist steal
+- !playlist 
+    - bot will print usage of !price commands
+
+### Commands | VIEWER
+- !songrequest [video-id|youtube-url]
+- !wrongsong
+    - will cancel song requested by user
+- !currentsong
+
+### Settings
+- !set volume [number]
+    - default: 25
+    - will set global volume for all songs
+- !set duration [number]
+    - default: 10
+    - set maximum song length in minutes (only for songrequests)
+- !set shuffle true/false
+    - default: false
+    - if set on true, playlist will play in random order
+
+## Miscellaneous settings and commands
+- !set list
+    - bot will print out list of all configuration
+- !enable [command] / !disable [command]
+    - will enable/disable a command
+- !set lang [language]
+    - will set language of your bot responses, currently available en, cs
+- !uptime
+    - how long your stream is online
+- !lastseen [username]
+    - when user send a message on your channel
+- !watched **or** !watched [username]
+    - how long is user watching your stream
