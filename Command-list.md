@@ -2,17 +2,30 @@ If you want to install and upgrade bot, check [Install and Upgrade](https://gith
 
 ## Table of contents
 - [Alias system](https://github.com/sogehige/SogeBot/wiki/Home/_edit#alias-system)
-
+- [Custom commands system](https://github.com/sogehige/SogeBot/wiki/Home/_edit#custom-commands-system)
 ## Notes
 Currently, there isn't possible to change permissions of commands.
 
 ## Alias system
-### Commands
-- !alias add [command] [alias]
+### Commands | OWNER
+- !alias add [command] [alias] 
     - will create alias for specified command
     - e.g !alias add points exp - !exp will trigger !points command
-- !alias list
+- !alias list 
     - bot will print list of created aliases
-- !alias remove [alias]
-- !alias
+- !alias remove [alias] 
+- !alias 
     - bot will print usage of !alias commands
+
+## Custom commands system
+### Note
+Currently, custom commands are used as trigger to post message as bot. Advanced custom commands will be available in future.
+### Commands | OWNER
+- !command add [command] [bot-response]
+    - will create command with specified response
+    - e.g !command add twitter You can check my twiter https://twitter.com/sogehige
+- !command list
+    - bot will print list of created commands
+- !command remove [command]
+- !command
+    - bot will print usage of !command commands
