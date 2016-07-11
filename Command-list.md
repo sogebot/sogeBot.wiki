@@ -1,5 +1,3 @@
-# Command list
-
 If you want to install and upgrade bot, check [Install and Upgrade](https://github.com/sogehige/SogeBot/wiki/Install-and-Upgrade) page
 
 ## Table of contents
