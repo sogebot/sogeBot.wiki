@@ -5,6 +5,7 @@ If you want to install and upgrade bot, check [Install and Upgrade](https://gith
 - [Custom commands system](https://github.com/sogehige/SogeBot/wiki/Command-list#custom-commands-system)
 - [Keywords system](https://github.com/sogehige/SogeBot/wiki/Command-list#keywords-system)
 - [Moderation system](https://github.com/sogehige/SogeBot/wiki/Command-list#moderation-system)
+- [Notice system](https://github.com/sogehige/SogeBot/wiki/Command-list#notice-system)
 
 ## Notes
 Currently, there isn't possible to change permissions of commands.
@@ -54,12 +55,38 @@ Currently, custom commands are used as trigger to post message as bot. Advanced 
 
 ### Settings
 - !set moderationLinks true/false
+    - default: true
     - will enable/disable links moderation
 - !set moderationSymbols true/false
+    - default: true
     - will enable/disable symbols moderation
 - !set moderationLongMessage true/false
+    - default: true
     - will enable/disable long message moderation
 - !set moderationCaps true/false
+    - default: true
     - will enable/disable caps moderation
 - !set moderationSpam true/false
+    - default: true
     - will enable/disable spam moderation
+
+## Notice system
+Notice system will periodically print out notices, when certain requirements are met.
+
+### Commands | OWNER
+- !notice add [text]
+- !notice list
+    - bot will print list of created notices
+- !notice get [notice-id]
+    - will print selected notice
+- !notice remove [notice-id]
+- !notice
+    - bot will print usage of !notice commands
+
+### Settings
+- !set noticeInterval [number]
+    - default: 10
+    - minimal amount of minutes to print notice
+- !set noticeMsgReq [number]
+    - default: 10
+    - minimal amount of messages in chat to print notice
