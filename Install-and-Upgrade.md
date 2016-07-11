@@ -25,3 +25,4 @@
     git stash; git pull --rebase origin master; git stash apply
 
 - if you want fresh bot installation, backup your config.ini and SogeBot.db and copy it to your new installation
+- **don't forget to npm install after each update**
