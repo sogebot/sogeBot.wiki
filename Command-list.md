@@ -4,6 +4,7 @@ If you want to install and upgrade bot, check [Install and Upgrade](https://gith
 - [Alias system](https://github.com/sogehige/SogeBot/wiki/Command-list#alias-system)
 - [Custom commands system](https://github.com/sogehige/SogeBot/wiki/Command-list#custom-commands-system)
 - [Keywords system](https://github.com/sogehige/SogeBot/wiki/Command-list#keywords-system)
+- [Moderation system](https://github.com/sogehige/SogeBot/wiki/Command-list#moderation-system)
 
 ## Notes
 Currently, there isn't possible to change permissions of commands.
@@ -45,3 +46,20 @@ Currently, custom commands are used as trigger to post message as bot. Advanced 
 - !keyword remove [keyword]
 - !keyword
     - bot will print usage of !keyword commands
+
+## Moderation system
+### Commands | OWNER
+- !permit [username]
+    - user will be able to post a **ONE** link without timeout
+
+### Settings
+- !set moderationLinks true/false
+    - will enable/disable links moderation
+- !set moderationSymbols true/false
+    - will enable/disable symbols moderation
+- !set moderationLongMessage true/false
+    - will enable/disable long message moderation
+- !set moderationCaps true/false
+    - will enable/disable caps moderation
+- !set moderationSpam true/false
+    - will enable/disable spam moderation
