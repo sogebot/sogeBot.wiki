@@ -7,6 +7,7 @@ If you want to install and upgrade bot, check [Install and Upgrade](https://gith
 - [Moderation system](https://github.com/sogehige/SogeBot/wiki/Command-list#moderation-system)
 - [Notice system](https://github.com/sogehige/SogeBot/wiki/Command-list#notice-system)
 - [Points system](https://github.com/sogehige/SogeBot/wiki/Command-list#points-system)
+- [Price system](https://github.com/sogehige/SogeBot/wiki/Command-list#price-system)
 
 ## Notes
 Currently, there isn't possible to change permissions of commands.
@@ -137,3 +138,17 @@ Notice system will periodically print out notices, when certain requirements are
 - !set pointsPerIntervalOffline [number]
     - default: 1
     - how many points to give per interval when offline
+
+## Price system
+### Note
+Price system will work only when Points system is enabled! Price system will put command behind points paywall.
+
+### Commands | OWNER
+- !price set [command] [number]
+    - will set price of command to [number] points
+- !price list
+    - bot will print list of created prices
+- !price unset [command]
+    - remove price of command
+- !price
+    - bot will print usage of !price commands
