@@ -1,8 +1,8 @@
 If you want to install and upgrade bot, check [Install and Upgrade](https://github.com/sogehige/SogeBot/wiki/Install-and-Upgrade) page
 
 ## Table of contents
-- [Alias system](https://github.com/sogehige/SogeBot/wiki/Home/_edit#alias-system)
-- [Custom commands system](https://github.com/sogehige/SogeBot/wiki/Home/_edit#custom-commands-system)
+- [Alias system](https://github.com/sogehige/SogeBot/wiki/Command-list#alias-system)
+- [Custom commands system](https://github.com/sogehige/SogeBot/wiki/Command-list#custom-commands-system)
 
 ## Notes
 Currently, there isn't possible to change permissions of commands.
