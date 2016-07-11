@@ -3,6 +3,7 @@ If you want to install and upgrade bot, check [Install and Upgrade](https://gith
 ## Table of contents
 - [Alias system](https://github.com/sogehige/SogeBot/wiki/Command-list#alias-system)
 - [Custom commands system](https://github.com/sogehige/SogeBot/wiki/Command-list#custom-commands-system)
+- [Keywords system](https://github.com/sogehige/SogeBot/wiki/Command-list#keywords-system)
 
 ## Notes
 Currently, there isn't possible to change permissions of commands.
@@ -25,8 +26,22 @@ Currently, custom commands are used as trigger to post message as bot. Advanced 
 - !command add [command] [bot-response]
     - will create command with specified response
     - e.g !command add twitter You can check my twiter https://twitter.com/sogehige
+    - then response is triggered with !twitter
 - !command list
     - bot will print list of created commands
 - !command remove [command]
 - !command
     - bot will print usage of !command commands
+
+## Keywords system
+### Commands | OWNER
+- !keyword add [keyword] [bot-response]
+    - will create keyword with specified response
+    - e.g !keyword add twitter You can check my twiter https://twitter.com/sogehige
+    - then response is triggered with twitter 
+    - "Do you have twitter?" -> bot will automatically response
+- !keyword list
+    - bot will print list of created keywords
+- !keyword remove [keyword]
+- !keyword
+    - bot will print usage of !keyword commands
