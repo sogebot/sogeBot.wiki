@@ -53,7 +53,7 @@ Currently, custom commands are used as trigger to post message as bot. Advanced 
     - bot will print usage of !keyword commands
 
 ## Moderation system
-### Commands | OWNER
+### Commands | MODS
 - !permit [username]
     - user will be able to post a **ONE** link without timeout
 
