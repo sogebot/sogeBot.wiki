@@ -1,6 +1,7 @@
 If you want to install and upgrade bot, check [Install and Upgrade](https://github.com/sogehige/SogeBot/wiki/Install-and-Upgrade) page
 
 ## Table of contents
+- [Permissions](https://github.com/sogehige/SogeBot/wiki/Command-list#permissions)
 - [Alias system](https://github.com/sogehige/SogeBot/wiki/Command-list#alias-system)
 - [Custom commands system](https://github.com/sogehige/SogeBot/wiki/Command-list#custom-commands-system)
 - [Keywords system](https://github.com/sogehige/SogeBot/wiki/Command-list#keywords-system)
@@ -11,8 +12,12 @@ If you want to install and upgrade bot, check [Install and Upgrade](https://gith
 - [Songs system](https://github.com/sogehige/SogeBot/wiki/Command-list#songs-system)
 - [Miscellaneous settings and commands](https://github.com/sogehige/SogeBot/wiki/Command-list#miscellaneous-settings-and-commands)
 
-## Notes
-Currently, there isn't possible to change permissions of commands.
+## Permissions
+Permissions can be set and changed for every command.
+### Commands | OWNER
+- !permission [viewer|mods|owner] [command]
+    - example: !permission viewer points set
+    - **!points set** will be usable by any viewer
 
 ## Alias system
 ### Commands | OWNER
