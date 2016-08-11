@@ -78,6 +78,9 @@ Currently, custom commands are used as trigger to post message as bot. Advanced 
 - !set moderationSpam true/false
     - default: true
     - will enable/disable spam moderation
+- !set moderationWarnings [number]
+    - default: 0
+    - will enable additional warnings before timeout
 
 ## Notice system
 Notice system will periodically print out notices, when certain requirements are met.
