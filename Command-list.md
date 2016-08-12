@@ -10,6 +10,7 @@ If you want to install and upgrade bot, check [Install and Upgrade](https://gith
 - [Points system](https://github.com/sogehige/SogeBot/wiki/Command-list#points-system)
 - [Price system](https://github.com/sogehige/SogeBot/wiki/Command-list#price-system)
 - [Songs system](https://github.com/sogehige/SogeBot/wiki/Command-list#songs-system)
+- [Ranks system](https://github.com/sogehige/SogeBot/wiki/Command-list#ranks-system)
 - [Miscellaneous settings and commands](https://github.com/sogehige/SogeBot/wiki/Command-list#miscellaneous-settings-and-commands)
 
 ## Permissions
@@ -196,6 +197,16 @@ Song system will serve songrequest list and playlist on specified port in config
     - default: false
     - if set on true, playlist will play in random order
 
+## Ranks system
+### Commands | OWNER
+- !rank add [hours] [rank]
+- !rank list
+- !rank remove [hours]
+- !rank help
+
+### Commands | VIEWER
+- !rank
+
 ## Miscellaneous settings and commands
 - !set list
     - bot will print out list of all configuration
@@ -209,3 +220,5 @@ Song system will serve songrequest list and playlist on specified port in config
     - when user send a message on your channel
 - !watched **or** !watched [username]
     - how long is user watching your stream
+- !me
+    - shows points, rank and watched time of user
