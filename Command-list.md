@@ -210,6 +210,9 @@ Song system will serve songrequest list and playlist on specified port in config
 
 ## Games
 ### Bets system
+#### Note
+Bets system will work only when Points system is enabled!
+
 #### Commands | MODS
 - !bet open [option option option ...] 
     - open a new bet with selected options
