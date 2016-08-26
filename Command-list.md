@@ -11,6 +11,7 @@ If you want to install and upgrade bot, check [Install and Upgrade](https://gith
 - [Price system](https://github.com/sogehige/SogeBot/wiki/Command-list#price-system)
 - [Songs system](https://github.com/sogehige/SogeBot/wiki/Command-list#songs-system)
 - [Ranks system](https://github.com/sogehige/SogeBot/wiki/Command-list#ranks-system)
+- [Games](https://github.com/sogehige/SogeBot/wiki/Command-list#games)
 - [Miscellaneous settings and commands](https://github.com/sogehige/SogeBot/wiki/Command-list#miscellaneous-settings-and-commands)
 
 ## Permissions
@@ -206,6 +207,28 @@ Song system will serve songrequest list and playlist on specified port in config
 
 ### Commands | VIEWER
 - !rank
+
+## Games
+### Bets system
+#### Commands | MODS
+- !bet open [option option option ...] 
+    - open a new bet with selected options
+- !bet close [option]                  
+    - close a bet and select option as winner
+- !bet close refundall                 
+    - close a bet and refund all participants
+
+#### Commands | VIEWERS
+- !bet                                                  
+    - gets an info about bet
+- !bet [option] [amount]                                
+    - bet [amount] of points on [option]
+
+#### Settings
+- !set betPercentGain [0-100]          
+    - sets amount of gain per option
+- !set betCloseTimer [minutes]         
+    - amount of minutes when you can bet
 
 ## Miscellaneous settings and commands
 - !set list
