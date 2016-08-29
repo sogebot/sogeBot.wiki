@@ -251,3 +251,5 @@ Bets system will work only when Points system is enabled!
     - how long is user watching your stream
 - !me
     - shows points, rank and watched time of user
+- !top [points|watched] [amount]
+    - shows top [amount] users ordered by [points|watched]
