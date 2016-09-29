@@ -6,10 +6,10 @@
        - username - you need to create twitch account for bot to use
        - password - you can get your oauth password here http://twitchapps.com/tmi/
        - owner - your twitch account, bot can be customized only with this account
-    - [ytplayer]
+    - [panel]
        - username - your login username to ytplayer
        - password - your login password to ytplayer
-       - port - port, where ytplayer will be served 
+       - port - port, where webpanel will be served 
     - [systems] - you are able to enable/disable bot systems, this needs a bot restart
 - before starting a bot, you need to install npm dependencies
 
