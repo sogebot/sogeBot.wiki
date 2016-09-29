@@ -260,7 +260,7 @@ Bets system will work only when Points system is enabled!
     - open a new bet with selected options
 - !bet close [option]                  
     - close a bet and select option as winner
-- !bet close refundall                 
+- !bet refund                 
     - close a bet and refund all participants
 
 #### Commands | VIEWERS
