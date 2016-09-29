@@ -17,7 +17,7 @@ If you want to install and upgrade bot, check [Install and Upgrade](https://gith
 ## Permissions
 Permissions can be set and changed for every command.
 ### Commands | OWNER
-- !permission [viewer|mods|owner] [command]
+- !permission [viewer|mods|owner|disable] [command]
     - example: !permission viewer points set
     - **!points set** will be usable by any viewer
 
@@ -68,18 +68,57 @@ Currently, custom commands are used as trigger to post message as bot. Advanced 
 - !set moderationLinks true/false
     - default: true
     - will enable/disable links moderation
+- !set moderationLinksTimeout [seconds]
+    - default: 120
+    - how long will be user timeouted for links
 - !set moderationSymbols true/false
     - default: true
     - will enable/disable symbols moderation
+- !set moderationSymbolsTimeout [seconds]
+    - default: 120
+    - how long will be user timeouted for symbols
+- !set moderationSymbolsTriggerLength [number-of-chars]
+    - default: 15
+    - chat messages with same or more than [number-of-chars] will be moderated with symbols
+- !set moderationSymbolsMaxConsecutively [number-of-chars]
+    - default: 10
+    - how many symbols can be sent consecutively
+- !set moderationSymbolsMaxPercent [percent]
+    - default: 50
+    - how many percentage of symbols can be in chat message
 - !set moderationLongMessage true/false
     - default: true
     - will enable/disable long message moderation
+- !set moderationLongMessageTimeout [seconds]
+    - default: 120
+    - how long will be user timeouted for symbols
+- !set moderationLongMessageTriggerLength [number-of-chars]
+    - default: 300
+    - chat messages with same or more than [number-of-chars] will be moderated as long message
 - !set moderationCaps true/false
     - default: true
     - will enable/disable caps moderation
+- !set moderationCapsTimeout [seconds]
+    - default: 120
+    - how long will be user timeouted for caps
+- !set moderationCapsTriggerLength [number-of-chars]
+    - default: 15
+    - chat messages with same or more than [number-of-chars] will be moderated with caps
+- !set moderationCapsMaxPercent [percent]
+    - default: 50
+    - how many percentage of caps can be in chat message
 - !set moderationSpam true/false
     - default: true
     - will enable/disable spam moderation
+- !set moderationSpamTimeout [seconds]
+    - default: 120
+    - how long will be user timeouted for spam
+- !set moderationSpamTriggerLength [number-of-chars]
+    - default: 15
+    - chat messages with same or more than [number-of-chars] will be moderated with spam
+- !set moderationSpamMaxLength [number-of-chars]
+    - default: 15
+    - how long spam messages can be expected (example: lorem ipsum lorem ipsum -> 'lorem ipsum' = 11 chars)
 - !set moderationWarnings [number]
     - default: 0
     - will enable additional warnings before timeout
@@ -239,8 +278,6 @@ Bets system will work only when Points system is enabled!
 ## Miscellaneous settings and commands
 - !set list
     - bot will print out list of all configuration
-- !enable [command] / !disable [command]
-    - will enable/disable a command
 - !set lang [language]
     - will set language of your bot responses, currently available en, cs
 - !uptime
