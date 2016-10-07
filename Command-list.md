@@ -119,6 +119,15 @@ Currently, custom commands are used as trigger to post message as bot. Advanced 
 - !set moderationSpamMaxLength [number-of-chars]
     - default: 15
     - how long spam messages can be expected (example: lorem ipsum lorem ipsum -> 'lorem ipsum' = 11 chars)
+- !set moderationEmotes true/false
+    - default: true
+    - will enable/disable emotes moderation
+- !set moderationEmotesTimeout [seconds]
+    - default: 120
+    - how long will be user timeouted for emotes
+- !set moderationEmotesMaxCount [number-of-emotes]
+    - default: 15
+    - chat messages with same or more than [number-of-emotes] will be moderated with emotes
 - !set moderationWarnings [number]
     - default: 0
     - will enable additional warnings before timeout
