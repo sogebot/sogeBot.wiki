@@ -7,6 +7,7 @@
        - password - you can get your oauth password here http://twitchapps.com/tmi/
        - owner - your twitch account, bot can be customized only with this account
        - color - your bot color in chat
+       - clientId - you can use specified clientId by default, or you can create you own application on twitch and use your own clientId
     - [panel]
        - username - your login username to ytplayer
        - password - your login password to ytplayer
