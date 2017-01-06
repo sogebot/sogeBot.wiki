@@ -4,7 +4,7 @@
 - you need to configure authentications in **config.ini**, which contain several categories
     - [twitch]
        - username - you need to create twitch account for bot to use
-       - password - you can get your oauth password here http://twitchapps.com/tmi/
+       - password - you can get your oauth password here http://oauth.sogehige.tv/
        - owner - your twitch account, bot can be customized only with this account
        - color - your bot color in chat
        - clientId - you can use specified clientId by default, or you can create you own application on twitch and use your own clientId
