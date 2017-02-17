@@ -12,6 +12,7 @@ If you want to install and upgrade bot, check [Install and Upgrade](https://gith
 - [Songs system](https://github.com/sogehige/SogeBot/wiki/Command-list#songs-system)
 - [Ranks system](https://github.com/sogehige/SogeBot/wiki/Command-list#ranks-system)
 - [Raffle system](https://github.com/sogehige/SogeBot/wiki/Command-list#raffle-system)
+- [Queue system](https://github.com/sogehige/SogeBot/wiki/Command-list#queue-system)
 - [Games](https://github.com/sogehige/SogeBot/wiki/Command-list#games)
 - [Miscellaneous settings and commands](https://github.com/sogehige/SogeBot/wiki/Command-list#miscellaneous-settings-and-commands)
 
@@ -270,6 +271,22 @@ Song system will serve songrequest list and playlist on specified port in config
     - open a new raffle with selected keyword, for followers? (optional)
 - !set raffleAnnounceInterval [minutes] 
     - reannounce raffle interval each x minutes
+
+### Commands | VIEWER
+- !raffle
+    - gets an info about raffle
+- ![raffle-keyword]
+    - join a raffle
+
+## Queue system
+| Command              | Default permission | Info                                           |
+|----------------------|:------------------:|------------------------------------------------|
+| !queue               | VIEWERS            | gets an info whether queue is opened or closed |
+| !queue open          | OWNER              | open a queue                                   |
+| !queue close         | OWNER              | close a queue                                  |
+| !queue pick [amount] | OWNER              | pick [amount] \(optional) of users from queue  |
+| !queue join          | VIEWERS            | join a queue                                   |
+| !queue clear         | OWNER              | clear a queue                                  |
 
 ### Commands | VIEWER
 - !raffle
