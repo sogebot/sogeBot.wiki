@@ -11,6 +11,7 @@ If you want to install and upgrade bot, check [Install and Upgrade](https://gith
 - [Price system](https://github.com/sogehige/SogeBot/wiki/Command-list#price-system)
 - [Songs system](https://github.com/sogehige/SogeBot/wiki/Command-list#songs-system)
 - [Ranks system](https://github.com/sogehige/SogeBot/wiki/Command-list#ranks-system)
+- [Raffle system](https://github.com/sogehige/SogeBot/wiki/Command-list#raffle-system)
 - [Games](https://github.com/sogehige/SogeBot/wiki/Command-list#games)
 - [Miscellaneous settings and commands](https://github.com/sogehige/SogeBot/wiki/Command-list#miscellaneous-settings-and-commands)
 
@@ -258,6 +259,23 @@ Song system will serve songrequest list and playlist on specified port in config
 
 ### Commands | VIEWER
 - !rank
+
+## Raffle system
+### Commands | OWNER
+- !raffle pick
+    - pick or repick a winner of raffle
+- !raffle close
+    - close a raffle manually
+- !raffle open [raffle-keyword] [followers]
+    - open a new raffle with selected keyword, for followers? (optional)
+- ![raffle-keyword]
+    - join a raffle
+- !set raffleAnnounceInterval [minutes] 
+    - reannounce raffle interval each x minutes
+
+### Commands | VIEWER
+- !raffle
+    - gets an info about raffle
 
 ## Games
 ### Bets system
