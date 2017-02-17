@@ -268,14 +268,14 @@ Song system will serve songrequest list and playlist on specified port in config
     - close a raffle manually
 - !raffle open [raffle-keyword] [followers]
     - open a new raffle with selected keyword, for followers? (optional)
-- ![raffle-keyword]
-    - join a raffle
 - !set raffleAnnounceInterval [minutes] 
     - reannounce raffle interval each x minutes
 
 ### Commands | VIEWER
 - !raffle
     - gets an info about raffle
+- ![raffle-keyword]
+    - join a raffle
 
 ## Games
 ### Bets system
