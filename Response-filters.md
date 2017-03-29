@@ -30,23 +30,23 @@ Response filters are usable in notices, custom commands, keywords
     - _command:_ `!mmr`
     - _response:_ `(set.mmr)`
     - _chat:_ `!mmr 1000`
-    - _response_: `no response` - bot will silently set mmr variable to 1000
+    - _bot response_: `no response` - bot will silently set mmr variable to 1000
 
 `(var.#)` - will set value for specified variable **if** argument is passed, else will return its value
   - **example:**
     - _command:_ `!mmr`
     - _response:_ `My MMR value is (var.mmr)`
     - _chat:_ `!mmr 1000`
-    - _response_: `no response` - bot will silently set mmr variable to 1000
+    - _bot response_: `no response` - bot will silently set mmr variable to 1000
     - _chat:_ `!mmr`
-    - _response_: `My MMR value is 1000`
+    - _bot response_: `My MMR value is 1000`
 
 `(param)` - is temporary variable
   - **example:**
     - _command:_ `!say`
     - _response:_ `(sender) said: (param)`
     - _chat:_ `!say Awesome!`
-    - _response_: `@foobar said: Awesome!`
+    - _bot response_: `@foobar said: Awesome!`
  
 ## Custom APIs
 `(api|http://your.desired.url)` - will load data from specified url
@@ -56,7 +56,7 @@ Response filters are usable in notices, custom commands, keywords
     - _command:_ `!stats`
     - _response:_ `(api|https://csgo-stats.net/api/nightbot/rank/sogehige/sogehige) (sender), (api._response)`
     - _chat:_ `!stats`
-    - _response_: `@foobar , Kills: 47182, Deaths: 47915, K/D: 0.98, Headshots: 39.0%, Accuracy: 18.5% - https://csgo-stats.net/player/sogehige/`
+    - _bot response_: `@foobar , Kills: 47182, Deaths: 47915, K/D: 0.98, Headshots: 39.0%, Accuracy: 18.5% - https://csgo-stats.net/player/sogehige/`
 
 `(api.#)` - returns json data of specified attribute
   - JSON arrays are accesible as well - _example:_ `(api.some[0].value[1])`
@@ -64,4 +64,4 @@ Response filters are usable in notices, custom commands, keywords
     - _command:_ `!api`
     - _response:_ `(api|https://jsonplaceholder.typicode.com/posts/5) UserId: (api.userId), id: (api.id), title: (api.title), body: (api.body)`
     - _chat_: `!api`
-    - _response_: `UserId: 1, id: 5, title: nesciunt quas odio, body: repudiandae veniam quaerat sunt sedalias aut fugiat sit autem sed estvoluptatem omnis possimus esse voluptatibus quisest aut tenetur dolor neque`
+    - _bot response_: `UserId: 1, id: 5, title: nesciunt quas odio, body: repudiandae veniam quaerat sunt sedalias aut fugiat sit autem sed estvoluptatem omnis possimus esse voluptatibus quisest aut tenetur dolor neque`
