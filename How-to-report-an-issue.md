@@ -8,7 +8,7 @@ Please provide specified information to your issue report
 
 **Npm version:**
 
-**Does node_modules folder remove and npm install solved issue?**: Y/N
+**Does node_modules folder remove and npm install solved issue?**:
 
 **Issue description:**
 
