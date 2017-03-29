@@ -17,7 +17,5 @@ Response filters are usable in notices, custom commands, keywords
 
 `(random.true-or-false)` - returns randomly true/false
 
-***
-
 ## Custom variables
 
