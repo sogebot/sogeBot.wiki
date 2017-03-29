@@ -26,5 +26,15 @@ Response filters are usable in notices, custom commands, keywords
   - **example:**
     - _command:_ `!mmr`
     - _response:_ `(set.mmr)`
-    - _chat:_ !mmr 1000
-    - _response_: _no response_ - bot will silently set mmr variable to 1000
+    - _chat:_ `!mmr 1000`
+    - _response_: `no response` - bot will silently set mmr variable to 1000
+
+`(var.#)` - will set value for specified variable **if** argument is passed, else will return its value
+  - **example:**
+    - _command:_ `!mmr`
+    - _response:_ `My MMR value is (var.mmr)`
+    - _chat:_ `!mmr 1000`
+    - _response_: `no response` - bot will silently set mmr variable to 1000
+    - _chat:_ `!mmr`
+    - _response_: My MMR value is 1000
+ 
