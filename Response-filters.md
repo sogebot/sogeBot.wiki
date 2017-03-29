@@ -54,11 +54,12 @@ Response filters are usable in notices, custom commands, keywords
 `(api._response)` - returns response, if api response is string
   - **example:**
     - _command:_ `!stats`
-    - _response:_ (api|https://csgo-stats.net/api/nightbot/rank/sogehige/sogehige) (sender), (api._response)
+    - _response:_ `(api|https://csgo-stats.net/api/nightbot/rank/sogehige/sogehige) (sender), (api._response)`
     - _chat:_ `!stats`
     - _response_: `@foobar , Kills: 47182, Deaths: 47915, K/D: 0.98, Headshots: 39.0%, Accuracy: 18.5% - https://csgo-stats.net/player/sogehige/`
 
 `(api.#)` - returns json data of specified attribute
+  - JSON arrays are accesible as well - _example:_ `(api.some[0].value[1])`
   - **example:**
     - _command:_ `!api`
     - _response:_ `(api|https://jsonplaceholder.typicode.com/posts/5) UserId: (api.userId), id: (api.id), title: (api.title), body: (api.body)`
