@@ -1,4 +1,4 @@
-Please provide specified information to your [issue report](https://github.com/sogehige/SogeBot/issues/new?labels=bugs)
+Please provide specified information to your [issue report](https://github.com/sogehige/SogeBot/issues/new?labels=bug)
 
 ***
 
