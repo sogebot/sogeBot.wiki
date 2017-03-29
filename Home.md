@@ -1,1 +1,8 @@
 Welcome to the SogeBot wiki!
+
+## Table of contents
+- [Install and upgrade guide](https://github.com/sogehige/SogeBot/wiki/Install-and-Upgrade)
+- [Command list](https://github.com/sogehige/SogeBot/wiki/Command-list)
+- [Response filters](https://github.com/sogehige/SogeBot/wiki/Response-filters)
+- [How to report an issue](https://github.com/sogehige/SogeBot/wiki/How-to-report-an-issue)
+- [FAQ](https://github.com/sogehige/SogeBot/wiki/FAQ)
