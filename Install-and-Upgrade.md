@@ -10,13 +10,14 @@
        - password - your login password to ytplayer
        - port - port, where webpanel will be served 
     - [systems] - you are able to enable/disable bot systems, this needs a bot restart
+- if you want to use `!title` and `!game` you need to add bot as editor channel in http://twitch.tv/yourusername/dashboard/permissions 
 - before starting a bot, you need to install npm dependencies
 
-    npm install
+    `npm install`
 
 - start bot
 
-    npm start
+    `npm start`
 
 ### Upgrade
 - Backup your config.ini and SogeBot.db
