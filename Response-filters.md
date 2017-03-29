@@ -18,4 +18,13 @@ Response filters are usable in notices, custom commands, keywords
 `(random.true-or-false)` - returns randomly true/false
 
 ## Custom variables
+**\#** is name of variable, e.g. mmr as `(get.mmr)`
 
+`(get.#)` - will return value of specified variable
+
+`(set.#)` - will set value for specified variable 
+  - **example:**
+    - _command:_ `!mmr`
+    - _response:_ `(set.mmr)`
+    - _chat:_ !mmr 1000
+    - _response_: _no response_ - bot will silently set mmr variable to 1000
