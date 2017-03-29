@@ -1,5 +1,7 @@
 Please provide specified information to your issue report
 
+***
+
 **Bot version:**
 
 **Node.js version:**
@@ -8,7 +10,7 @@ Please provide specified information to your issue report
 
 **Issue description:**
 
-**Expected result: **
+**Expected result:**
 
 
 Attach your logs/exception.log file if bot crashes
