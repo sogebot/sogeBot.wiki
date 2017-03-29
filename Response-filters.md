@@ -1,5 +1,8 @@
 Response filters are usable in notices, custom commands, keywords
 
+## Global variables
+`(sender)` - returns username of viewer, who triggered this message
+
 ## Random filters
 `(random.online.viewer)` - returns random online viewer
 
@@ -30,11 +33,19 @@ Response filters are usable in notices, custom commands, keywords
     - _response_: `no response` - bot will silently set mmr variable to 1000
 
 `(var.#)` - will set value for specified variable **if** argument is passed, else will return its value
+  - **IS USABLE ONLY WITH CUSTOM COMMANDS**
   - **example:**
     - _command:_ `!mmr`
     - _response:_ `My MMR value is (var.mmr)`
     - _chat:_ `!mmr 1000`
     - _response_: `no response` - bot will silently set mmr variable to 1000
     - _chat:_ `!mmr`
-    - _response_: My MMR value is 1000
+    - _response_: `My MMR value is 1000`
+
+`(param)` - is temporary variable
+  - **example:**
+    - _command:_ `!say`
+    - _response:_ `(sender) said: (param)`
+    - _chat:_ `!say Awesome!`
+    - _response_: `foobar said: Awesome!`
  
