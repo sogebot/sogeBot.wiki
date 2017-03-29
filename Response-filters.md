@@ -1,0 +1,1 @@
+Response filters are usable in notices, custom commands, keywords
