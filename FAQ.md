@@ -13,3 +13,9 @@
 **Question:** Why !title and !game commands doesn't work?
 
 **Answer:** Bot need channel editor permissions in http://twitch.tv/yourusername/dashboard/permissions and bot oauth token must be generated through http://oauth.sogehige.tv/
+
+***
+
+**Question:** How can I run bot on boot/startup?
+
+**Answer:** You can use [pm2](https://github.com/Unitech/pm2) to manage your bot instance and have it started on boot
