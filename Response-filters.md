@@ -65,3 +65,18 @@ Response filters are usable in notices, custom commands, keywords
     - _response:_ `(api|https://jsonplaceholder.typicode.com/posts/5) UserId: (api.userId), id: (api.id), title: (api.title), body: (api.body)`
     - _chat_: `!api`
     - _bot response_: `UserId: 1, id: 5, title: nesciunt quas odio, body: repudiandae veniam quaerat sunt sedalias aut fugiat sit autem sed estvoluptatem omnis possimus esse voluptatibus quisest aut tenetur dolor neque`
+
+## Command filters
+**Usage 1:**
+_command:_ `!buypermit`
+_response:_ `(command.permit.sender) You have bought a 1 link permit for (price)`
+_chat:_ `foobar: !buypermit`
+_bot example response in chat_: `You have bough  a 1 link permit for 100 Points`
+Bot will then send permit command for sender `!permit foobar` with *muted* permit message
+
+**Usage 2:**
+_command:_ `!play`
+_response:_ `(command.songrequest.J73cZQzhPW0) You just requested some song!`
+_chat:_ `foobar: !play`
+_bot example response in chat_: `You just requested some song!`
+Bot will then send songrequest command for id `!songrequest J73cZQzhPW0` with *muted* songrequest message
