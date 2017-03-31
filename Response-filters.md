@@ -2,6 +2,13 @@ Response filters are usable in notices, custom commands, keywords
 
 ## Global variables
 `(sender)` - returns username of viewer, who triggered this message
+`(price)` - returns command price
+`(game)` - return current game
+`(status)` - return current status
+
+## Online/offline filters
+`(onlineonly)` - will enable command only if stream is online
+`(offlineonly)` - will enable command only if stream is offline
 
 ## Random filters
 `(random.online.viewer)` - returns random online viewer
@@ -67,16 +74,17 @@ Response filters are usable in notices, custom commands, keywords
     - _bot response_: `UserId: 1, id: 5, title: nesciunt quas odio, body: repudiandae veniam quaerat sunt sedalias aut fugiat sit autem sed estvoluptatem omnis possimus esse voluptatibus quisest aut tenetur dolor neque`
 
 ## Command filters
+`(command.<command>.<argument>)` - run `!<command> <argument>`
 **Usage 1:**
-_command:_ `!buypermit`
-_response:_ `(command.permit.sender) You have bought a 1 link permit for (price)`
-_chat:_ `foobar: !buypermit`
-_bot example response in chat_: `You have bough  a 1 link permit for 100 Points`
-Bot will then send permit command for sender `!permit foobar` with *muted* permit message
+- _command:_ `!buypermit`
+- _response:_ `(command.permit.sender) You have bought a 1 link permit for (price)`
+- _chat:_ `foobar: !buypermit`
+- _bot example response in chat_: `You have bough  a 1 link permit for 100 Points`
+- Bot will then send permit command for sender `!permit foobar` with *muted* permit message
 
 **Usage 2:**
-_command:_ `!play`
-_response:_ `(command.songrequest.J73cZQzhPW0) You just requested some song!`
-_chat:_ `foobar: !play`
-_bot example response in chat_: `You just requested some song!`
-Bot will then send songrequest command for id `!songrequest J73cZQzhPW0` with *muted* songrequest message
+- _command:_ `!play`
+- _response:_ `(command.songrequest.J73cZQzhPW0) You just requested some song!`
+- _chat:_ `foobar: !play`
+- _bot example response in chat_: `You just requested some song!`
+- Bot will then send songrequest command for id `!songrequest J73cZQzhPW0` with *muted* songrequest message
