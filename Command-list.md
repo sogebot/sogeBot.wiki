@@ -25,12 +25,12 @@ Permissions can be set and changed for every command.
 
 ## Alias system
 ### Commands | OWNER
-- !alias add [command] [alias] 
+- !alias add ![command] ![alias] 
     - will create alias for specified command
     - e.g !alias add points exp - !exp will trigger !points command
 - !alias list 
     - bot will print list of created aliases
-- !alias remove [alias] 
+- !alias remove ![alias] 
 - !alias 
     - bot will print usage of !alias commands
 
