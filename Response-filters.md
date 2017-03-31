@@ -79,6 +79,7 @@ Response filters are usable in notices, custom commands, keywords
 
 ## Command filters
 `(command.<command>.<argument>)` - run `!<command> <argument>`
+
 **Usage 1:**
 - _command:_ `!buypermit`
 - _response:_ `(command.permit.sender) You have bought a 1 link permit for (price)`
