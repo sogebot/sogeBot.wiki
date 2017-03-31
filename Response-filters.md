@@ -79,6 +79,7 @@ Response filters are usable in notices, custom commands, keywords
 
 ## Command filters
 `(command.<command>.<argument>)` - run `!<command> <argument>`
+
 `(command.<command>)` - run `!<command>`
 
 **Usage 1:**
