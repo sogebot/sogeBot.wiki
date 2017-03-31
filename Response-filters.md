@@ -2,12 +2,16 @@ Response filters are usable in notices, custom commands, keywords
 
 ## Global variables
 `(sender)` - returns username of viewer, who triggered this message
+
 `(price)` - returns command price
+
 `(game)` - return current game
+
 `(status)` - return current status
 
 ## Online/offline filters
 `(onlineonly)` - will enable command only if stream is online
+
 `(offlineonly)` - will enable command only if stream is offline
 
 ## Random filters
