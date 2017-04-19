@@ -1,6 +1,5 @@
 # Stats
-## General Info
-To hide unwanted stat, add this to your style (where \<stat> is viewers, uptime, followers)
+**Note:** To hide unwanted stat, add this to your style (where \<stat> is viewers, uptime, followers)
 
     span.<stat> {
         display: none !important;
