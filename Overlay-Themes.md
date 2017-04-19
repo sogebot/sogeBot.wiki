@@ -1,4 +1,11 @@
 # Stats
+## General Info
+To hide unwanted stat, add this to your style (where \<stat> is viewers, uptime, followers)
+
+    span.<stat> {
+        display: none !important;
+    }
+
 ## PlayerUnknown's Battlegrounds
 ### Horizontal
 ![](https://lh5.googleusercontent.com/FzgzwFDy9jkH3uJ8toaqrR3ycWBd3ZpJjI8yblbaLRdF78K-YLdvDIwOGiS_haJZpaMFCIumMEKe-Ic=w1920-h1057)
