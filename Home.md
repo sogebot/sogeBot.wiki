@@ -4,5 +4,6 @@ Welcome to the SogeBot wiki!
 - [Install and upgrade guide](https://github.com/sogehige/SogeBot/wiki/Install-and-Upgrade)
 - [Command list](https://github.com/sogehige/SogeBot/wiki/Command-list)
 - [Response filters](https://github.com/sogehige/SogeBot/wiki/Response-filters)
+- [Overlay themes](https://github.com/sogehige/SogeBot/wiki/Overlay-Themes)
 - [How to report an issue](https://github.com/sogehige/SogeBot/wiki/How-to-report-an-issue)
 - [FAQ](https://github.com/sogehige/SogeBot/wiki/FAQ)
