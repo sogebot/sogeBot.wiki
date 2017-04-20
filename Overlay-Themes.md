@@ -9,11 +9,11 @@ If you have a theme of your own and want to share, don't be afraid to [contribut
 
 ## PlayerUnknown's Battlegrounds
 ### Horizontal
-![](http://imgur.com/Ub2uK9q)
+![](http://imgur.com/Ub2uK9q.png)
 
 Copy [styles](https://drive.google.com/open?id=0B-_RLmmL4nXnXzNFR2t2bEJDV28) to OBS
 
 ### Vertical
-![](http://imgur.com/tVm2ruz)
+![](http://imgur.com/tVm2ruz.png)
 
 Copy [styles](https://drive.google.com/file/d/0B-_RLmmL4nXnMkRxQS0xMjAwU28/view?usp=sharing) to OBS
