@@ -15,6 +15,7 @@
 
     `npm install`
 
+- check [release page](https://github.com/sogehige/SogeBot/releases/latest) if you need to run `npm migrate`
 - start bot
 
     `npm start`
