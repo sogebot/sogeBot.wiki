@@ -319,7 +319,14 @@ Bets system will work only when Points system is enabled!
 - !set betCloseTimer [minutes]         
     - amount of minutes when you can bet
 
+### Gambling system
+#### Commands | VIEWERS
+`!seppuku` - will kick user from chat
+
+`!roulette` - 50% chance to kick user from chat
+
 ## Miscellaneous settings and commands
+- !followage
 - !set list
     - bot will print out list of all configuration
 - !set lang [language]
