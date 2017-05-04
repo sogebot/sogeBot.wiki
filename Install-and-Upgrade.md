@@ -20,8 +20,7 @@
 
     `npm start`
 
-- To access webpanel, go to:
-   `http://localhost:<port>` where port is configured in config.ini (default: 20000)
+- To access webpanel, go to `http://localhost:<port>` where port is configured in config.ini (default: 20000)
 
 ### Upgrade
 - Backup your config.ini and SogeBot.db
