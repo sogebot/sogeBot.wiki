@@ -78,20 +78,20 @@ Response filters are usable in notices, custom commands, keywords
     - _bot response_: `UserId: 1, id: 5, title: nesciunt quas odio, body: repudiandae veniam quaerat sunt sedalias aut fugiat sit autem sed estvoluptatem omnis possimus esse voluptatibus quisest aut tenetur dolor neque`
 
 ## Command filters
-`(command.<command>.<argument>)` - run `!<command> <argument>`
+`(!<command>.<argument>)` - run `!<command> <argument>`
 
-`(command.<command>)` - run `!<command>`
+`(!<command>)` - run `!<command>`
 
 **Usage 1:**
 - _command:_ `!buypermit`
-- _response:_ `(command.permit.sender) You have bought a 1 link permit for (price)`
+- _response:_ `(!permit.sender) You have bought a 1 link permit for (price)`
 - _chat:_ `foobar: !buypermit`
 - _bot example response in chat_: `You have bough  a 1 link permit for 100 Points`
 - Bot will then send permit command for sender `!permit foobar` with *muted* permit message
 
 **Usage 2:**
 - _command:_ `!play`
-- _response:_ `(command.songrequest.J73cZQzhPW0) You just requested some song!`
+- _response:_ `(!songrequest.J73cZQzhPW0) You just requested some song!`
 - _chat:_ `foobar: !play`
 - _bot example response in chat_: `You just requested some song!`
 - Bot will then send songrequest command for id `!songrequest J73cZQzhPW0` with *muted* songrequest message
@@ -99,10 +99,14 @@ Response filters are usable in notices, custom commands, keywords
 ## List filters
 `(list.alias)` - will return list of your visible aliases
 
+`(list.!alias)` - will return list of your visible !aliases
+
 `(list.commands)` - will return list of your visible custom commands
+
+`(list.!commands)` - will return list of your visible custom !commands
 
 **Usage:**
 - _command:_ `!list`
 - _response:_ `My uber super awesome command list: (list.commands)`
 - _chat:_ `foobar: !list`
-- _bot example response in chat_: `My uber super awesome command list: !test, !test2`
+- _bot example response in chat_: `My uber super awesome command list: test, test2`
