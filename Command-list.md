@@ -25,28 +25,33 @@ Permissions can be set and changed for every command.
 
 ## Alias system
 ### Commands | OWNER
-- !alias add [command] [alias] 
-    - will create alias for specified command
-    - e.g !alias add points exp - !exp will trigger !points command
-- !alias list 
-    - bot will print list of created aliases
-- !alias remove [alias] 
-- !alias 
-    - bot will print usage of !alias commands
+`!alias add !<command> !<alias>` - will create alias for specified command
+
+`!alias list` - bot will print list of created aliases
+
+`!alias remove !<alias>` - remove alias
+
+`!alias toggle !<alias>` - enable/disable specified alias
+
+`!alias toggle-visibility !<alias>` - enable/disable **visibility** of specified alias
+
+`!alias` - bot will print usage of !alias commands
 
 ## Custom commands system
 ### Note
 Currently, custom commands are used as trigger to post message as bot. Advanced custom commands will be available in future.
 ### Commands | OWNER
-- !command add [command] [bot-response]
-    - will create command with specified response
-    - e.g !command add twitter You can check my twiter https://twitter.com/sogehige
-    - then response is triggered with !twitter
-- !command list
-    - bot will print list of created commands
-- !command remove [command]
-- !command
-    - bot will print usage of !command commands
+`!command add !<command> <bot-response>` - will create command with specified response
+
+`!command list` - bot will print list of created commands
+
+`!command remove !<command>`
+
+`!command toggle !<command>` - enable/disable specified command
+
+`!command toggle-visibility !<command>` - enable/disable **visibility** of specified command
+
+`!command` - bot will print usage of !command commands
 
 ## Keywords system
 ### Commands | OWNER
