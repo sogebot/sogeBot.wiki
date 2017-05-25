@@ -14,6 +14,7 @@ If you want to install and upgrade bot, check [Install and Upgrade](https://gith
 - [Ranks system](https://github.com/sogehige/SogeBot/wiki/Command-list#ranks-system)
 - [Raffle system](https://github.com/sogehige/SogeBot/wiki/Command-list#raffle-system)
 - [Queue system](https://github.com/sogehige/SogeBot/wiki/Command-list#queue-system)
+- [Highlights system](https://github.com/sogehige/SogeBot/wiki/Command-list#Highlights-system)
 - [Games](https://github.com/sogehige/SogeBot/wiki/Command-list#games)
 - [Miscellaneous settings and commands](https://github.com/sogehige/SogeBot/wiki/Command-list#miscellaneous-settings-and-commands)
 
@@ -306,6 +307,11 @@ Song system will serve songrequest list and playlist on specified port in config
     - gets an info about raffle
 - ![raffle-keyword]
     - join a raffle
+
+## Highlights system
+`!highlight <optional-description>` - save highlight timestamp with optional-description
+
+`!highlight list` - get list of highlights in current running or latest stream
 
 ## Games
 ### Bets system
