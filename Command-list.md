@@ -326,18 +326,20 @@ Bets system will work only when Points system is enabled!
 `!roulette` - 50% chance to kick user from chat
 
 ## Miscellaneous settings and commands
-- !followage
-- !set list
-    - bot will print out list of all configuration
-- !set lang [language]
-    - will set language of your bot responses, currently available en, cs
-- !uptime
-    - how long your stream is online
-- !lastseen [username]
-    - when user send a message on your channel
-- !watched **or** !watched [username]
-    - how long is user watching your stream
-- !me
-    - shows points, rank and watched time of user
-- !top [time|points]
-    - shows top 10 users ordered by [time|points]
+`!followage <optional-username>` - how long is user following channel with optional username
+
+`!age <optional-username>` - how old is users account 
+
+`!set list` - bot will print out list of all configuration
+
+`!set lang <language>` - will set language of your bot responses, currently available en, cs
+
+`!uptime` - how long your stream is online
+
+`!lastseen <username>` - when user send a message on your channel
+
+`!watched <optional-username>` - how long user watching your stream with optional username
+
+`!me` - shows points, rank, watched time of user and message count
+
+`!top <time|points>` - shows top 10 users ordered by [time|points]
