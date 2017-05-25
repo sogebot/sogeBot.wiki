@@ -4,6 +4,7 @@ If you want to install and upgrade bot, check [Install and Upgrade](https://gith
 - [Permissions](https://github.com/sogehige/SogeBot/wiki/Command-list#permissions)
 - [Alias system](https://github.com/sogehige/SogeBot/wiki/Command-list#alias-system)
 - [Custom commands system](https://github.com/sogehige/SogeBot/wiki/Command-list#custom-commands-system)
+- [Commands cooldowns system](https://github.com/sogehige/SogeBot/wiki/Command-list#commands-cooldowns-system)
 - [Keywords system](https://github.com/sogehige/SogeBot/wiki/Command-list#keywords-system)
 - [Moderation system](https://github.com/sogehige/SogeBot/wiki/Command-list#moderation-system)
 - [Notice system](https://github.com/sogehige/SogeBot/wiki/Command-list#notice-system)
@@ -52,6 +53,9 @@ Currently, custom commands are used as trigger to post message as bot. Advanced 
 `!command toggle-visibility !<command>` - enable/disable **visibility** of specified command
 
 `!command` - bot will print usage of !command commands
+
+## Commands cooldowns system
+`!cooldown <command> <global/user> <seconds> <true/false>` - set cooldown for command (per user or global), true/false sets whisper message, if you want to unset, set 0 seconds
 
 ## Keywords system
 ### Commands | OWNER
