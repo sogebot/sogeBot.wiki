@@ -25,3 +25,8 @@
 **Question:** Why is bot not sending whisper messages?
 
 **Answer:** Please read https://discuss.dev.twitch.tv/t/have-a-chat-whisper-bot-let-us-know/10651 and register your bot in application form
+
+To get your bot user_id
+    curl -H 'Accept: application/vnd.twitchtv.v5+json' \
+    -H 'Client-ID: 1wjn1i3792t71tl90fmyvd0zl6ri2vg' \
+    -X GET https://api.twitch.tv/kraken/users?login=<yourbotusername>
