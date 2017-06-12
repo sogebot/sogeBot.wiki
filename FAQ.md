@@ -19,3 +19,9 @@
 **Question:** How can I run bot on boot/startup?
 
 **Answer:** You can use [pm2](https://github.com/Unitech/pm2) to manage your bot instance and have it started on boot
+
+***
+
+**Question:** Why is bot not sending whisper messages?
+
+**Answer:** Please read https://discuss.dev.twitch.tv/t/have-a-chat-whisper-bot-let-us-know/10651 and register your bot in application form
