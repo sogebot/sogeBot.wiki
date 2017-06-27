@@ -60,7 +60,7 @@ Response filters are usable in notices, custom commands, keywords
     - _bot response_: `@foobar said: Awesome!`
  
 ## Custom APIs
-`(api|http://your.desired.url)` - will load data from specified url
+`(api|http://your.desired.url)` - will load data from specified url - only **UTF-8** responses are supported
 
 `(api._response)` - returns response, if api response is string
   - **example:**
