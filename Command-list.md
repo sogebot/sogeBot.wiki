@@ -291,7 +291,7 @@ Song system will serve songrequest list and playlist on specified port in config
 
 `!raffle` - **VIEWER** - gets an info about raffle
 
-`![raffle-keyword]` - **VIEWER** - join a raffle
+`![raffle-keyword]` *or* `![raffle-keyword] <tickets>` - **VIEWER** - join a raffle *or* ticket raffle with amount of tickets
 
 ## Queue system
 | Command              | Default permission | Info                                           |
