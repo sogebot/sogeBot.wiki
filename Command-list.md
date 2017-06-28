@@ -337,10 +337,12 @@ Bets system will work only when Points system is enabled!
     - amount of minutes when you can bet
 
 ### Gambling system
-#### Commands | VIEWERS
-`!seppuku` - will kick user from chat
+#### Commands
+`!duel <points>` - **VIEWERS** - start or participate in duel
 
-`!roulette` - 50% chance to kick user from chat
+`!seppuku` - **VIEWERS** - will kick user from chat
+
+`!roulette` - **VIEWERS** - 50% chance to kick user from chat
 
 ## Miscellaneous settings and commands
 `!followage <optional-username>` - how long is user following channel with optional username
