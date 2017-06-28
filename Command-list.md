@@ -15,6 +15,7 @@ If you want to install and upgrade bot, check [Install and Upgrade](https://gith
 - [Raffle system](https://github.com/sogehige/SogeBot/wiki/Command-list#raffle-system)
 - [Queue system](https://github.com/sogehige/SogeBot/wiki/Command-list#queue-system)
 - [Highlights system](https://github.com/sogehige/SogeBot/wiki/Command-list#Highlights-system)
+- [Overlays](https://github.com/sogehige/SogeBot/wiki/Command-list#Overlays)
 - [Games](https://github.com/sogehige/SogeBot/wiki/Command-list#games)
 - [Miscellaneous settings and commands](https://github.com/sogehige/SogeBot/wiki/Command-list#miscellaneous-settings-and-commands)
 
@@ -312,6 +313,15 @@ Song system will serve songrequest list and playlist on specified port in config
 `!highlight <optional-description>` - save highlight timestamp with optional-description
 
 `!highlight list` - get list of highlights in current running or latest stream
+
+## Overlays
+`!alert type=<image|audio> duration=<default:1000> time=<default:1000> delay=<default:0> position=<default:center> volume=<default:100>`
+  - type - image or audio
+  - duration - how long should be fadeIn animation in ms (default: 1000)
+  - time - when should disappear in ms (default: 1000)
+  - delay - delay of show/play in seconds (default: 0)
+  - position - top (or top-center), top-left, top-right, left, center, right, bottom (or bottom-center), bottom-left, bottom-right (default: center)
+  - volume - set audio volume 0-100 (default: 100)
 
 ## Games
 ### Bets system
