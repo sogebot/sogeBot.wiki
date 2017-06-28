@@ -276,21 +276,22 @@ Song system will serve songrequest list and playlist on specified port in config
 - !rank
 
 ## Raffle system
-### Commands | OWNER
-- !raffle pick
-    - pick or repick a winner of raffle
-- !raffle close
-    - close a raffle manually
-- !raffle open [raffle-keyword] [followers]
-    - open a new raffle with selected keyword, for followers? (optional)
-- !set raffleAnnounceInterval [minutes] 
-    - reannounce raffle interval each x minutes
+### Commands
+`!raffle pick` - **OWNER** - pick or repick a winner of raffle
 
-### Commands | VIEWER
-- !raffle
-    - gets an info about raffle
-- ![raffle-keyword]
-    - join a raffle
+`!raffle close` - **OWNER** - close a raffle manually
+
+`!raffle open [raffle-keyword] [product] [min=#] [max=#] [time=#] [type=keyword|tickets] [followers]`  - **OWNER**
+  - open a new raffle with selected keyword for specified product (optional),
+  - min=# - minimal of tickets to join, max=# - max of tickets to join
+  - time=# (optional) - minimal watched time in minutes, for followers? (optional)
+  - type=keyword or type=tickets
+
+`!set raffleAnnounceInterval [minutes]` - **OWNER** - reannounce raffle interval each x minutes
+
+`!raffle` - **VIEWER** - gets an info about raffle
+
+`![raffle-keyword]` - **VIEWER** - join a raffle
 
 ## Queue system
 | Command              | Default permission | Info                                           |
