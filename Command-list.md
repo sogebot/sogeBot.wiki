@@ -56,7 +56,9 @@ Currently, custom commands are used as trigger to post message as bot. Advanced 
 `!command` - bot will print usage of !command commands
 
 ## Commands cooldowns system
-`!cooldown <command> <global/user> <seconds> <true/false>` - set cooldown for command (per user or global), true/false sets whisper message, if you want to unset, set 0 seconds
+`!cooldown <command> <global/user> <seconds> <true/false>` - **OWNER** - set cooldown for command (per user or global), true/false sets whisper message, if you want to unset, set 0 seconds
+
+`!cooldown toggle <command>` - **OWNER** - enable/disable specified command cooldown
 
 ## Keywords system
 ### Commands | OWNER
