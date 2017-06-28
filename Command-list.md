@@ -76,9 +76,8 @@ Currently, custom commands are used as trigger to post message as bot. Advanced 
 `!keyword` - bot will print usage of !keyword commands
 
 ## Moderation system
-### Commands | MODS
-- !permit [username]
-    - user will be able to post a **ONE** link without timeout
+### Commands
+`!permit <username> <count:optional:default:1>` - **MODS** - user will be able to post a <count> of link without timeout
 
 ### Settings
 - !set moderationLinks true/false
