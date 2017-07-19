@@ -8,7 +8,7 @@ Please provide specified information to your [issue report](https://github.com/s
 
 **Npm version:**
 
-**Does node_modules folder remove and npm install solved issue?**:
+**Does node_modules folder and package-lock.json remove and npm install solved issue?**:
 
 **Issue description:**
 
