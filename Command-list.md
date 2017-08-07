@@ -323,6 +323,11 @@ Song system will serve songrequest list and playlist on specified port in config
   - position - top (or top-center), top-left, top-right, left, center, right, bottom (or bottom-center), bottom-left, bottom-right (default: center)
   - volume - set audio volume 0-100 (default: 100)
 
+`!alert` can be also chainable with more than one type
+
+**Example:**
+`!alert type=image url=https://vignette3.wikia.nocookie.net/nonciclopedia/images/c/c5/Nelson_Muntz.png/revision/latest?cb=20100615074911 duration=250 time=750 position=bottom-right | type=audio url=https://www.myinstants.com/media/sounds/the-simpsons-nelsons-haha.mp3`
+
 ## Games
 ### Bets system
 #### Note
