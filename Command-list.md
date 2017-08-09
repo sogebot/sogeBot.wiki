@@ -319,7 +319,7 @@ Song system will serve songrequest list and playlist on specified port in config
   - type - image or audio
   - duration - how long should be fadeIn animation in ms (default: 1000)
   - time - when should disappear in ms (default: 1000)
-  - delay - delay of show/play in seconds (default: 0)
+  - delay - delay of show/play in ms (default: 0)
   - position - top (or top-center), top-left, top-right, left, center, right, bottom (or bottom-center), bottom-left, bottom-right (default: center)
   - volume - set audio volume 0-100 (default: 100)
 
