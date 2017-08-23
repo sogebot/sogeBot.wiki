@@ -8,6 +8,8 @@
 - Start sogeTicker
 > npm start
 
+**NOTE:** sogeTicker must be on same PC as your OBS installation
+
 # OBS configuration
 
 - Enable replay buffer, set your save replay buffer hotkey
