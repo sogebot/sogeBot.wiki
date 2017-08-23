@@ -1,1 +1,16 @@
-TBD
+# sogeTicker configuration
+
+- Download and install latest Node.js - https://nodejs.org/en/download/current/
+- Download latest sogeTicker - https://github.com/sogehige/sogeTicker/archive/master.zip
+- Unzip and install all sogeTicker dependencies
+> npm install
+- Edit config.ini file to your liking
+- Start sogeTicker
+> npm start
+
+# OBS configuration
+
+- Enable replay buffer, set your save replay buffer hotkey
+- You need to set your recordings to save as **mp4**
+
+**WARNING:** mp4 are not recommended to use for local recordings, unfortunately, only mp4 are working correctly in a browser
