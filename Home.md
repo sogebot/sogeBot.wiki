@@ -7,3 +7,6 @@ Welcome to the SogeBot wiki!
 - [Overlay themes](https://github.com/sogehige/SogeBot/wiki/Overlay-Themes)
 - [How to report an issue](https://github.com/sogehige/SogeBot/wiki/How-to-report-an-issue)
 - [FAQ](https://github.com/sogehige/SogeBot/wiki/FAQ)
+
+## HOWTOs
+- [OBS Replays through alert system](https://github.com/sogehige/sogeBot/wiki/OBS-replays-through-alert-systems)
