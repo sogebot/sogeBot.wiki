@@ -368,6 +368,15 @@ Bets system will work only when Points system is enabled!
 
 `!roulette` - **VIEWERS** - 50% chance to kick user from chat
 
+`!fightme <user>` - **VIEWERS** - user who lost will me kicked from a chat
+
+#### Settings
+`!set duelCooldown <seconds>` - global cooldown for !duel
+
+`!set fightmeCooldown <seconds>` - global cooldown for !fightme
+
+`!set gamblingCooldownBypass true/false` - bypass cooldown for mods/owner
+
 ## Miscellaneous settings and commands
 `!followage <optional-username>` - how long is user following channel with optional username
 
