@@ -1,6 +1,7 @@
 If you want to install and upgrade bot, check [Install and Upgrade](https://github.com/sogehige/SogeBot/wiki/Install-and-Upgrade) page
 
 ## Table of contents
+- [Commercial](https://github.com/sogehige/SogeBot/wiki/Command-list#commercial)
 - [Permissions](https://github.com/sogehige/SogeBot/wiki/Command-list#permissions)
 - [Alias system](https://github.com/sogehige/SogeBot/wiki/Command-list#alias-system)
 - [Custom commands system](https://github.com/sogehige/SogeBot/wiki/Command-list#custom-commands-system)
@@ -18,6 +19,9 @@ If you want to install and upgrade bot, check [Install and Upgrade](https://gith
 - [Overlays](https://github.com/sogehige/SogeBot/wiki/Command-list#Overlays)
 - [Games](https://github.com/sogehige/SogeBot/wiki/Command-list#games)
 - [Miscellaneous settings and commands](https://github.com/sogehige/SogeBot/wiki/Command-list#miscellaneous-settings-and-commands)
+
+## Commercial
+`!commercial [seconds]` - run a commercial, valid seconds arguments: 30, 60, 90, 120, 150, 180
 
 ## Permissions
 Permissions can be set and changed for every command.
