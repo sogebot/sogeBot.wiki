@@ -395,3 +395,13 @@ Bets system will work only when Points system is enabled!
 `!me` - shows points, rank, watched time of user and message count
 
 `!top <time|points|messages>` - shows top 10 users ordered by [time|points|messages]
+
+`!set disableSettingsWhispers true/false` - disable whisper notification on settings change
+
+`!set disableWhisperListener true/false` - disable whisper command listening
+
+`!set disablePermissionWhispers true/false` - disable permissions error whispers
+
+`!set disableCooldownWhispers true/false` - disable cooldown whispers
+
+`!set disableRaffleWhispers true/false` - disable raffle whispers
