@@ -8,7 +8,9 @@
     - [panel]
        - username - your login username to ytplayer
        - password - your login password to ytplayer
-       - port - port, where webpanel will be served 
+       - port - port, where webpanel will be served
+       - domain - where is your bot served
+       - token - use default or change it to some random hash for more safety 
     - [systems] - you are able to enable/disable bot systems, this needs a bot restart
 - if you want to use `!title` and `!game` you need to add bot as channel editor in http://twitch.tv/yourusername/dashboard/permissions 
 - before starting a bot, you need to install npm dependencies
