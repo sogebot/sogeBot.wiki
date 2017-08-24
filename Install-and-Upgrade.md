@@ -5,6 +5,7 @@
        - password - you can get your oauth password here http://oauth.sogehige.tv/
        - owners - bot owners, e.g. someone1 or someone1, someone2
        - clientId - you can use specified clientId by default, or you can create you own application on twitch and use your own clientId
+       - color - set bot color in a chat, hex colors must be escaped \#191970
     - [panel]
        - username - your login username to ytplayer
        - password - your login password to ytplayer
