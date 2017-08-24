@@ -10,3 +10,5 @@ Welcome to the SogeBot wiki!
 
 ## HOWTOs
 - [OBS Replays through alert system](https://github.com/sogehige/sogeBot/wiki/OBS-replays-through-alert-systems)
+- [How to setup PhillipsHue system](https://github.com/sogehige/sogeBot/wiki/How-to-setup-PhillipsHue-system)
+- [Twitter integration](https://github.com/sogehige/sogeBot/wiki/Twitter-integration)
