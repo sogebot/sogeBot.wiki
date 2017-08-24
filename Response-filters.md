@@ -14,6 +14,12 @@ Response filters are usable in notices, custom commands, keywords
 
 `(offlineonly)` - will enable command only if stream is offline
 
+## Math filter
+`(math.#)` - solve a math problem
+  - **example:**
+    - `(math.5+6)`
+    - `(math.$bits*2)` - usable with variables in events
+
 ## Random filters
 `(random.online.viewer)` - returns random online viewer
 
