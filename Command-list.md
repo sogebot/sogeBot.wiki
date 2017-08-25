@@ -5,7 +5,7 @@ If you want to install and upgrade bot, check [Install and Upgrade](https://gith
 - [Permissions](https://github.com/sogehige/SogeBot/wiki/Command-list#permissions)
 - [Alias system](https://github.com/sogehige/SogeBot/wiki/Command-list#alias-system)
 - [Custom commands system](https://github.com/sogehige/SogeBot/wiki/Command-list#custom-commands-system)
-- [Commands cooldowns system](https://github.com/sogehige/SogeBot/wiki/Command-list#commands-cooldowns-system)
+- [Cooldowns system](https://github.com/sogehige/SogeBot/wiki/Command-list#cooldowns-system)
 - [Keywords system](https://github.com/sogehige/SogeBot/wiki/Command-list#keywords-system)
 - [Moderation system](https://github.com/sogehige/SogeBot/wiki/Command-list#moderation-system)
 - [Notice system](https://github.com/sogehige/SogeBot/wiki/Command-list#notice-system)
@@ -60,10 +60,16 @@ Currently, custom commands are used as trigger to post message as bot. Advanced 
 
 `!command` - bot will print usage of !command commands
 
-## Commands cooldowns system
-`!cooldown <command> <global/user> <seconds> <true/false>` - **OWNER** - set cooldown for command (per user or global), true/false sets whisper message, if you want to unset, set 0 seconds
+## Cooldowns system
+`!cooldown <!command/keyword> <global/user> <seconds> <true/false>` - **OWNER** - set cooldown for command or keyword (per user or global), true/false sets whisper message, if you want to unset, set 0 seconds
 
 `!cooldown toggle <command>` - **OWNER** - enable/disable specified command cooldown
+ 
+`!cooldown toggle moderators <keyword|!command>` - **OWNER** - enable/disable specified keyword or !command cooldown for moderators
+
+`!cooldown toggle owners <keyword|!command>` - **OWNER** - enable/disable specified keyword or !command cooldown for owners
+
+`!cooldown toggle enabled <keyword|!command>` - **OWNER** - enable/disable specified keyword or !command cooldown
 
 ## Keywords system
 ### Commands | OWNER
