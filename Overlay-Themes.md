@@ -17,3 +17,7 @@ Copy [styles](https://drive.google.com/open?id=0B-_RLmmL4nXnXzNFR2t2bEJDV28) to 
 ![](http://imgur.com/tVm2ruz.png)
 
 Copy [styles](https://drive.google.com/file/d/0B-_RLmmL4nXnMkRxQS0xMjAwU28/view?usp=sharing) to OBS
+
+# Replays
+## Add shadow for video (OBS style)
+`.replay { box-shadow: 0px 0px 20px #888888; }`
