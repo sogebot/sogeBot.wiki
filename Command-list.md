@@ -325,7 +325,7 @@ Song system will serve songrequest list and playlist on specified port in config
 `!highlight list` - get list of highlights in current running or latest stream
 
 ## Overlays
-`!alert type=<image|audio|video> duration=<default:1000> time=<default:1000> delay=<default:0> position=<default:center> volume=<default:100>` x-offset=<default:0> y-offset=<default:0> size=<default:not-set>
+`!alert type=<image|audio|video> duration=<default:1000> time=<default:1000> delay=<default:0> position=<default:center> volume=<default:100> x-offset=<default:0> y-offset=<default:0> size=<default:not-set>`
   - type - image, audio, video
   - duration - how long should be fadeIn animation in ms (default: 1000)
   - time - when should disappear in ms (default: 1000)
