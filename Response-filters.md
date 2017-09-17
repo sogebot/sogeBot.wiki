@@ -1,13 +1,25 @@
 Response filters are usable in notices, custom commands, keywords
 
 ## Global variables
-`(sender)` - returns username of viewer, who triggered this message
+`$sender` - returns username of viewer, who triggered this message
 
-`(price)` - returns command price
+`$price` - returns command price
 
-`(game)` - return current game
+`$game` - return current game
 
-`(status)` - return current status
+`$title` - return current status
+
+`$viewers` - return current viewers count
+
+`$views` - return current views count
+
+`$hosts` - return current hosts count
+
+`$followers` - return current followers count
+
+`$subscribers` - return current subscribers count
+
+`$bits` - return current bits count received during current stream
 
 ## Online/offline filters
 `(onlineonly)` - will enable command only if stream is online
