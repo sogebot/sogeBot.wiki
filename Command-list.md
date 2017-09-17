@@ -15,8 +15,8 @@ If you want to install and upgrade bot, check [Install and Upgrade](https://gith
 - [Ranks system](https://github.com/sogehige/SogeBot/wiki/Command-list#ranks-system)
 - [Raffle system](https://github.com/sogehige/SogeBot/wiki/Command-list#raffle-system)
 - [Queue system](https://github.com/sogehige/SogeBot/wiki/Command-list#queue-system)
-- [Highlights system](https://github.com/sogehige/SogeBot/wiki/Command-list#Highlights-system)
-- [Overlays](https://github.com/sogehige/SogeBot/wiki/Command-list#Overlays)
+- [Highlights system](https://github.com/sogehige/SogeBot/wiki/Command-list#highlights-system)
+- [Overlays](https://github.com/sogehige/SogeBot/wiki/Command-list#overlays)
 - [Games](https://github.com/sogehige/SogeBot/wiki/Command-list#games)
 - [Miscellaneous settings and commands](https://github.com/sogehige/SogeBot/wiki/Command-list#miscellaneous-settings-and-commands)
 
