@@ -338,6 +338,7 @@ Song system will serve songrequest list and playlist on specified port in config
   - filters(video) - grayscale, sepia, tint, washed
   - class - set css class of object
   - text(text) - need to be in simple quotation marks, example: `text='Lorem Ipsum'`
+
 `!alert` can be also chainable with more than one type
 
 **Example:**
