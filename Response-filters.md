@@ -21,6 +21,9 @@ Response filters are usable in notices, custom commands, keywords
 
 `$bits` - return current bits count received during current stream
 
+## Eval
+`(eval <yourJScode>)` - will evaluate your javascript code - there **must** be return value
+
 ## Online/offline filters
 `(onlineonly)` - will enable command only if stream is online
 

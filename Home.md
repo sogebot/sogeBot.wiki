@@ -13,3 +13,4 @@ Welcome to the SogeBot wiki!
 - [How to setup PhillipsHue system](https://github.com/sogehige/sogeBot/wiki/How-to-setup-PhillipsHue-system)
 - [Twitter integration](https://github.com/sogehige/sogeBot/wiki/Twitter-integration)
 - [Custom properties for eventlist](https://github.com/sogehige/sogeBot/wiki/Custom-properties-for-eventlist)
+- [Eval snippets](https://github.com/sogehige/sogeBot/wiki/Eval-snippets)

@@ -1,0 +1,11 @@
+These `eval` snippets are working with custom commands responses
+
+### 8ball game
+**command:** `!8ball`
+
+**response:**: `$sender asks '(param)' - (eval var sayings = ['Signs point to yes.', 'Yes.', 'Reply hazy, try again.', 'My sources say no.', 'You may rely on it.', 'Concentrate and ask again.', 'Outlook not so good.', 'It is decidedly so.', 'Better not tell you now.', 'Very doubtful.', 'Yes - definitely.', 'It is certain.', 'Cannot predict now.', 'Most likely.', 'Ask again later.', 'My reply is no.', 'Outlook good.', "Don't count on it."]; return sayings[Math.floor(Math.random() * sayings.length)];)`
+
+### Multitwitch url generator
+**command:** `!multi`
+
+**response:**: `(eval if (param.length === 0) return ''; else return 'http://multitwitch.tv/' + param.replace(/ /g, '/');)`
