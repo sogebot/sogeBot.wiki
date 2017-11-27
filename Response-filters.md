@@ -130,6 +130,8 @@ Response filters are usable in notices, custom commands, keywords
 
 `(list.!cooldown)` - will return list of your !cooldowns
 
+`(list.ranks)` - list of your ranks
+
 **Usage:**
 - _command:_ `!list`
 - _response:_ `My uber super awesome command list: (list.commands)`

@@ -13,7 +13,7 @@
 # OBS configuration
 
 - Enable replay buffer, set your save replay buffer hotkey
-- You need to set your recordings to save as **mp4**
+- You need to set your recordings to save as **mp4** or **flv**
 - Add alert overlay as browser source into obs
 
-**WARNING:** mp4 are not recommended to use for local recordings, unfortunately, only mp4 are working correctly in a browser
+**WARNING:** mp4 are not recommended to use for local recordings

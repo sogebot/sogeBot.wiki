@@ -8,7 +8,7 @@ If you want to install and upgrade bot, check [Install and Upgrade](https://gith
 - [Cooldowns system](https://github.com/sogehige/SogeBot/wiki/Command-list#cooldowns-system)
 - [Keywords system](https://github.com/sogehige/SogeBot/wiki/Command-list#keywords-system)
 - [Moderation system](https://github.com/sogehige/SogeBot/wiki/Command-list#moderation-system)
-- [Notice system](https://github.com/sogehige/SogeBot/wiki/Command-list#notice-system)
+- [Timers system](https://github.com/sogehige/SogeBot/wiki/Command-list#timers-system)
 - [Points system](https://github.com/sogehige/SogeBot/wiki/Command-list#points-system)
 - [Price system](https://github.com/sogehige/SogeBot/wiki/Command-list#price-system)
 - [Songs system](https://github.com/sogehige/SogeBot/wiki/Command-list#songs-system)
@@ -32,15 +32,17 @@ Permissions can be set and changed for every command.
 
 ## Alias system
 ### Commands | OWNER
-`!alias add !<command> !<alias>` - will create alias for specified command
+`!alias add !alias !command` - will create alias for specified command
+
+`!alias edit !alias !command`
 
 `!alias list` - bot will print list of created aliases
 
-`!alias remove !<alias>` - remove alias
+`!alias remove !alias` - remove alias
 
-`!alias toggle !<alias>` - enable/disable specified alias
+`!alias toggle !alias` - enable/disable specified alias
 
-`!alias toggle-visibility !<alias>` - enable/disable **visibility** of specified alias
+`!alias toggle-visibility !alias` - enable/disable **visibility** of specified alias
 
 `!alias` - bot will print usage of !alias commands
 
@@ -48,28 +50,28 @@ Permissions can be set and changed for every command.
 ### Note
 Currently, custom commands are used as trigger to post message as bot. Advanced custom commands will be available in future.
 ### Commands | OWNER
-`!command add !<command> <bot-response>` - will create command with specified response
+`!command add !command <bot-response>` - will create command with specified response
+
+`!command edit !command <bot-response>`
 
 `!command list` - bot will print list of created commands
 
-`!command remove !<command>`
+`!command remove !command`
 
-`!command toggle !<command>` - enable/disable specified command
+`!command toggle !command` - enable/disable specified command
 
-`!command toggle-visibility !<command>` - enable/disable **visibility** of specified command
+`!command toggle-visibility !command` - enable/disable **visibility** of specified command
 
 `!command` - bot will print usage of !command commands
 
 ## Cooldowns system
-`!cooldown <!command/keyword> <global/user> <seconds> <true/false>` - **OWNER** - set cooldown for command or keyword (per user or global), true/false sets whisper message, if you want to unset, set 0 seconds
-
-`!cooldown toggle <command>` - **OWNER** - enable/disable specified command cooldown
+`!cooldown <!command|keyword> <global|user> <seconds> <true|false>` - **OWNER** - set cooldown for command or keyword (per user or global), true/false sets whisper message, if you want to unset, set 0 seconds
  
-`!cooldown toggle moderators <keyword|!command>` - **OWNER** - enable/disable specified keyword or !command cooldown for moderators
+`!cooldown toggle moderators <keyword|!command> <global|user>` - **OWNER** - enable/disable specified keyword or !command cooldown for moderators
 
-`!cooldown toggle owners <keyword|!command>` - **OWNER** - enable/disable specified keyword or !command cooldown for owners
+`!cooldown toggle owners <keyword|!command> <global|user>` - **OWNER** - enable/disable specified keyword or !command cooldown for owners
 
-`!cooldown toggle enabled <keyword|!command>` - **OWNER** - enable/disable specified keyword or !command cooldown
+`!cooldown toggle enabled <keyword|!command> <global|user>` - **OWNER** - enable/disable specified keyword or !command cooldown
 
 ## Keywords system
 ### Commands | OWNER
@@ -79,6 +81,8 @@ Currently, custom commands are used as trigger to post message as bot. Advanced 
 > then response is triggered with twitter 
 
 > "Do you have twitter?" -> bot will automatically response
+
+`!keyword edit keyword <bot-response>`
 
 `!keyword list` - bot will print list of created keywords
 
@@ -163,26 +167,28 @@ Currently, custom commands are used as trigger to post message as bot. Advanced 
     - default: true
     - will enable/disable timeouts warnings
 
-## Notice system
-Notice system will periodically print out notices, when certain requirements are met.
+## Timers system
+Timers system will periodically print out set responses, when certain requirements are met.
 
 ### Commands | OWNER
-- !notice add [text]
-- !notice list
-    - bot will print list of created notices
-- !notice get [notice-id]
-    - will print selected notice
-- !notice remove [notice-id]
-- !notice
-    - bot will print usage of !notice commands
+`!timers set -name [name-of-timer] -messages [num-of-msgs-to-trigger|default:0] -seconds [trigger-every-x-seconds|default:60]` - will create or update timers with specified requirements to meet
 
-### Settings
-- !set noticeInterval [number]
-    - default: 10
-    - minimal amount of minutes to print notice
-- !set noticeMsgReq [number]
-    - default: 10
-    - minimal amount of messages in chat to print notice
+`!timers unset -name [name-of-timer]` - remove timer and all responses
+
+`!timers add -name [name-of-timer] -response '[response]'` - add response to specified timer
+
+`!timers rm -id [id-of-response]` - remove response by id
+
+`!timers list` - return list of timers
+
+`!timers list -name [name-of-timer]` - return responses of specified timer
+
+`!timers toggle -name [name-of-timer]` - enable/disable specified timer
+
+`!timers toggle -id [id-of-response]` - enable/disable specified response
+
+`!timers` - show timers system usage help
+
 
 ## Points system
 ### Commands | OWNER
@@ -387,6 +393,8 @@ Bets system will work only when Points system is enabled!
 `!set gamblingCooldownBypass true/false` - bypass cooldown for mods/owner
 
 ## Miscellaneous settings and commands
+`!merge from-user to-user` - will move old username to new username
+
 `!followage <optional-username>` - how long is user following channel with optional username
 
 `!age <optional-username>` - how old is users account 
@@ -409,8 +417,4 @@ Bets system will work only when Points system is enabled!
 
 `!set disableWhisperListener true/false` - disable whisper command listening
 
-`!set disablePermissionWhispers true/false` - disable permissions error whispers
-
-`!set disableCooldownWhispers true/false` - disable cooldown whispers
-
-`!set disableRaffleWhispers true/false` - disable raffle whispers
+`!set sendWitMe true/false` - use /me for bot responses
