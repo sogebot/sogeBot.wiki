@@ -271,15 +271,21 @@ Song system will serve songrequest list and playlist on specified port in config
 - !currentsong
 
 ### Settings
-- !set volume [number]
+- !set songs_volume [number]
     - default: 25
     - will set global volume for all songs
-- !set duration [number]
+- !set songs_duration [number]
     - default: 10
     - set maximum song length in minutes (only for songrequests)
-- !set shuffle true/false
+- !set songs_shuffle true/false
     - default: false
     - if set on true, playlist will play in random order
+- !set songs_playlist true/false
+    - default: true
+    - if set on true, playlist will play 
+- !set songs_songrequest true/false
+    - default: true
+    - if set on true, songrequests will play
 
 ## Ranks system
 ### Commands | OWNER
