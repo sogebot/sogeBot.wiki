@@ -18,7 +18,6 @@
 
     `npm install`
 
-- check [release page](https://github.com/sogehige/SogeBot/releases/latest) if you need to run `npm migrate`
 - start bot
 
     `npm start`
@@ -26,7 +25,7 @@
 - To access webpanel, go to `http://localhost:<port>` where port is configured in config.ini (default: 20000)
 
 ### Upgrade
-- Backup your config.ini and SogeBot.db
+- Backup your `config.json` and `db` folder
 - unzip new sogeBot version
-- copy your backup files to a bot directory
+- copy your backup files/directories to a bot directory
 - run **npm install** and you're ready!
