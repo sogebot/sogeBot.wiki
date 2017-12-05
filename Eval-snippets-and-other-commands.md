@@ -20,7 +20,7 @@ These `eval` snippets are working with custom commands responses
 **response:** `(eval if (param.length === 0) return ''; else return 'http://multitwitch.tv/' + param.replace(/ /g, '/');)`
 
 ### Love command
-!commands add !love There is a $(customapi http://2g.be/twitch/randomnumber.php?=defstart=1&defend=100)% chance of love between $(user) and $(touser)
 
 **command:** `!love`
+
 **response:** `(api|http://2g.be/twitch/randomnumber.php?=defstart=1&defend=100) There is a (api._response)% change of love between $sender and $param
