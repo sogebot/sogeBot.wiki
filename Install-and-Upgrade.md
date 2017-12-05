@@ -25,7 +25,7 @@
 - To access webpanel, go to `http://localhost:<port>` where port is configured in config.ini (default: 20000)
 
 ### Upgrade
-- Backup your `config.json` and `db` folder
+- Backup your `config.json` and `db` folder, if you are using `nedb`
 - unzip new sogeBot version
 - copy your backup files/directories to a bot directory
 - run **npm install** and you're ready!
