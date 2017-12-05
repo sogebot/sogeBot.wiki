@@ -1,5 +1,12 @@
 These `eval` snippets are working with custom commands responses
 
+#### Available eval variables
+**random**: same values as random filter - random.viewer, random.online.viewer....if no user is selected -> null
+
+**sender**: current user who evoked eval
+
+**param**: param of command
+
 ### 8ball game
 **command:** `!8ball`
 
