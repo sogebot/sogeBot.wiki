@@ -23,4 +23,4 @@ These `eval` snippets are working with custom commands responses
 
 **command:** `!love`
 
-**response:** `(api|http://2g.be/twitch/randomnumber.php?=defstart=1&defend=100) There is a (api._response)% change of love between $sender and $param`
+**response:** `(api|http://2g.be/twitch/randomnumber.php?=defstart=1&defend=100) There is a (api._response)% change of love between $sender and (param)`
