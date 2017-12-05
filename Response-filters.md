@@ -24,6 +24,10 @@ Response filters are usable in notices, custom commands, keywords
 ## Eval
 `(eval <yourJScode>)` - will evaluate your javascript code - there **must** be return value
 
+## If
+`(if '$game'=='Dota 2'|Is dota|Is not dota)` - will evaluate your javascript if code
+`(if $viewers>5|Is more than 5 viewers|Is less)` - will evaluate your javascript if code
+
 ## Online/offline filters
 `(onlineonly)` - will enable command only if stream is online
 
