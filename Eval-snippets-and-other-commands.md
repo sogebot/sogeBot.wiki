@@ -1,6 +1,8 @@
 These `eval` snippets are working with custom commands responses
 
 #### Available eval variables
+**_**: *5.10.0* - lodash - see https://lodash.com/docs/
+
 **is**: sender informations - is.subscriber, is.follower, is.mod, is.online
 
 **random**: same values as random filter - random.viewer, random.online.viewer....if no user is selected -> null
@@ -8,6 +10,8 @@ These `eval` snippets are working with custom commands responses
 **sender**: current user who evoked eval
 
 **param**: param of command
+
+**users**: *5.10.0* - list of all users in db
 
 ### 8ball game
 **command:** `!8ball`
