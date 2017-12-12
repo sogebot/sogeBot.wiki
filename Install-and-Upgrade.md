@@ -1,18 +1,6 @@
 ## Install and Upgrade
 ### Installation
-    - [twitch]
-       - username - you need to create twitch account for bot to use
-       - password - you can get your oauth password here http://oauth.sogehige.tv/
-       - owners - bot owners, e.g. someone1 or someone1, someone2
-       - clientId - you can use specified clientId by default, or you can create you own application on twitch and use your own clientId
-       - color - set bot color in a chat, hex colors must be escaped \#191970
-    - [panel]
-       - username - your login username to ytplayer
-       - password - your login password to ytplayer
-       - port - port, where webpanel will be served
-       - domain - where is your bot served
-       - token - use default or change it to some random hash for more safety 
-    - [systems] - you are able to enable/disable bot systems, this needs a bot restart
+- Copy `config.example.json` to `config.json` and set everything as desired in `config` part
 - if you want to use `!title` and `!game` you need to add bot as channel editor in http://twitch.tv/yourusername/dashboard/permissions 
 - before starting a bot, you need to install npm dependencies
 
