@@ -106,6 +106,10 @@ Response filters are usable in notices, custom commands, keywords
     - _bot response_: `UserId: 1, id: 5, title: nesciunt quas odio, body: repudiandae veniam quaerat sunt sedalias aut fugiat sit autem sed estvoluptatem omnis possimus esse voluptatibus quisest aut tenetur dolor neque`
 
 ## Command filters
+**5.10.0** - `(!<command> <argument>)` - run silently `!<command> argument`
+
+**5.10.0** - `(!points add $sender 1000)` - run silently `!points add soge__ 1000`
+
 `(!<command>.<argument>)` - run `!<command> <argument>`
 
 `(!<command>)` - run `!<command>`
