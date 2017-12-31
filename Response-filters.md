@@ -90,6 +90,8 @@ Response filters are usable in notices, custom commands, keywords
 ## Custom APIs
 `(api|http://your.desired.url)` - will load data from specified url - only **UTF-8** responses are supported
 
+**5.11.0** - `(api|http://your.desired.url?query=$querystring)` - will load data from specified url with specified *querystring*
+
 `(api._response)` - returns response, if api response is string
   - **example:**
     - _command:_ `!stats`
