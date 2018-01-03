@@ -1,6 +1,7 @@
 ## Install and Upgrade
 ### Installation
 - Copy `config.example.json` to `config.json` and set everything as desired in `config` part
+- Its recommended to [create your own clientId](https://github.com/sogehige/sogeBot/wiki/custom-clientId-(recommended)) and use it in a bot
 - if you want to use `!title` and `!game` you need to add bot as channel editor in http://twitch.tv/yourusername/dashboard/permissions 
 - before starting a bot, you need to install npm dependencies
 
