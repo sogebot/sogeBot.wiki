@@ -410,6 +410,10 @@ Bets system will work only when Points system is enabled!
 
 `!uptime` - how long your stream is online
 
+`!subs` - show online subs count, last sub and how long ago
+
+`!followers` - show online followers count, last follow and how long ago
+
 `!lastseen <username>` - when user send a message on your channel
 
 `!watched <optional-username>` - how long user watching your stream with optional username
