@@ -6,3 +6,4 @@ You can define several custom properties for your eventlist which are set throug
 - order - asc, desc
 - ignore - host, cheer, follow, sub, resub
 - count - default: 5
+- display - default: username,event - set in which order and what to show in eventlist
