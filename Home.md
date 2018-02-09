@@ -16,3 +16,4 @@ Welcome to the SogeBot wiki!
 - [Eval snippets and other commands](https://github.com/sogehige/sogeBot/wiki/Eval-snippets-and-other-commands)
 - [Database configuration - NeDB, MongoDB](https://github.com/sogehige/sogeBot/wiki/Database-configuration)
 - [custom clientId (recommended)](https://github.com/sogehige/sogeBot/wiki/custom-clientId-(recommended))
+- [Blacklisting and whitelisting words](https://github.com/sogehige/sogeBot/wiki/Blacklisting-and-whitelisting-words)
