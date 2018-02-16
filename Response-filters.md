@@ -60,21 +60,12 @@ Response filters are usable in notices, custom commands, keywords
 `(random.true-or-false)` - returns randomly true/false
 
 ## Custom variables
-**\#** is name of variable, e.g. mmr as `(get.mmr)`
+**\#** is name of variable, e.g. mmr as `$_mmr`
 
-`(get.#)` - will return value of specified variable
-
-`(set.#)` - will set value for specified variable 
+`($_#)` - will set value for specified variable **if** argument is passed, else will return its value
   - **example:**
     - _command:_ `!mmr`
-    - _response:_ `(set.mmr)`
-    - _chat:_ `!mmr 1000`
-    - _bot response_: `@foo 1000` - bot will set mmr variable to 1000 and respond with value
-
-`(var.#)` - will set value for specified variable **if** argument is passed, else will return its value
-  - **example:**
-    - _command:_ `!mmr`
-    - _response:_ `My MMR value is (var.mmr)`
+    - _response:_ `My MMR value is $_mmr`
     - _chat:_ `!mmr 1000` < only for owners and mods
     - _bot response_: `no response` - bot will silently set mmr variable to 1000
     - _chat:_ `!mmr`
@@ -90,7 +81,7 @@ Response filters are usable in notices, custom commands, keywords
 ## Custom APIs
 `(api|http://your.desired.url)` - will load data from specified url - only **UTF-8** responses are supported
 
-**5.11.0** - `(api|http://your.desired.url?query=$querystring)` - will load data from specified url with specified *querystring*
+`(api|http://your.desired.url?query=$querystring)` - will load data from specified url with specified *querystring*
 
 `(api._response)` - returns response, if api response is string
   - **example:**
@@ -118,7 +109,7 @@ Response filters are usable in notices, custom commands, keywords
 
 `(!<command>)` - run `!<command>`
 
-**5.12.0** - `(!!<command>)` - run command **silently**
+`(!!<command>)` - run command **silently**
 
 **Usage 1:**
 - _command:_ `!buypermit`
