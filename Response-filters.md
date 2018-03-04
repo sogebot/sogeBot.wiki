@@ -1,4 +1,4 @@
-Response filters are usable in notices, custom commands, keywords
+Response filters are usable in notices, custom commands, keywords and text overlay
 
 ## Global variables
 `$sender` - returns username of viewer, who triggered this message
@@ -20,6 +20,8 @@ Response filters are usable in notices, custom commands, keywords
 `$subscribers` - return current subscribers count
 
 `$bits` - return current bits count received during current stream
+
+`$currentSong` - return current song playing in YTplayer widget
 
 ## Eval
 `(eval <yourJScode>)` - will evaluate your javascript code - there **must** be return value
