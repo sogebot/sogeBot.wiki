@@ -39,3 +39,5 @@ These `eval` snippets are working with custom commands responses
 **command:** `!inc`
 
 **response:** `(eval return '(!testvariable ' + (parseInt('$_test', 10)+1) + ')')`
+
+**response 2 (if you want quiet command):** `(eval return '(!!testvariable ' + (parseInt('$_test', 10)+1) + ')')`
