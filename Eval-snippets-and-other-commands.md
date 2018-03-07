@@ -28,3 +28,14 @@ These `eval` snippets are working with custom commands responses
 **command:** `!love`
 
 **response:** `There is a (random.number-0-to-100)% chance of love between $sender and (param)`
+
+### Custom variable increment
+#### Custom variable command
+**command:** `!testvariable `
+
+**response:** `$_test`
+
+#### Eval command
+**command:** `!inc`
+
+**response:** `(eval return '(!testvariable ' + (parseInt('$_test', 10)+1) + ')')`
