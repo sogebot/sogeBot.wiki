@@ -1,5 +1,3 @@
-# Spotify
-
 Current integration is enabling `$currentSong` from Spotify
 
 ## How to setup
