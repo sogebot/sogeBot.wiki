@@ -22,8 +22,18 @@ Current integration is enabling `$currentSong` from Spotify
 ![](https://drive.google.com/uc?id=1-4fzHmhc6Wzc9c0ez8vTEVWe0DcniWWl)
 ![](https://drive.google.com/uc?id=1NmBFtnI08bd1P7HkC1Pf2b9XVdN-uF1i)
 
+6. Enable integration
 
+![](https://drive.google.com/uc?id=1bmH5HFwAzeSVZsQgsvH4nzMytD_NxEnQ)
 
+7. Authorize user
+
+![](https://drive.google.com/uc?id=1Ec8V_w_jhPEVleCcDjJ3IvEtbLAgEnbi)
+![](https://drive.google.com/uc?id=1c7O85ZxLfCMdFuUYyn7LzYKtVeA6S_av)
+
+8. Done, user is authorized
+
+![](https://drive.google.com/uc?id=12tQTYfiVwW7mwvLsCocrBayRLy-Rld2Q)
 
 
 
