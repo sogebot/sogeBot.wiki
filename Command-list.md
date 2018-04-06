@@ -32,9 +32,9 @@ Permissions can be set and changed for every command.
 
 ## Alias system
 ### Commands | OWNER
-`!alias add !alias !command` - will create alias for specified command
+`!alias add owner|mod|regular|viewer !alias !command` - will create alias for specified command
 
-`!alias edit !alias !command`
+`!alias edit owner|mod|regular|viewer !alias !command`
 
 `!alias list` - bot will print list of created aliases
 
@@ -50,9 +50,9 @@ Permissions can be set and changed for every command.
 ### Note
 Currently, custom commands are used as trigger to post message as bot. Advanced custom commands will be available in future.
 ### Commands | OWNER
-`!command add !command <bot-response>` - will create command with specified response
+`!command add owner|mod|regular|viewer !command <bot-response>` - will create command with specified response
 
-`!command edit !command <bot-response>`
+`!command edit owner|mod|regular|viewer !command <bot-response>`
 
 `!command list` - bot will print list of created commands
 
