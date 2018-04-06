@@ -47,8 +47,6 @@ Permissions can be set and changed for every command.
 `!alias` - bot will print usage of !alias commands
 
 ## Custom commands system
-### Note
-Currently, custom commands are used as trigger to post message as bot. Advanced custom commands will be available in future.
 ### Commands | OWNER
 `!command add owner|mod|regular|viewer !command <bot-response>` - will create command with specified response
 
