@@ -83,7 +83,7 @@ Response filters are usable in notices, custom commands, keywords and text overl
 `$!param` - is not required temporary variable
   - **example:**
     - _command:_ `!say`
-    - _response:_ `$sender said: $param`
+    - _response:_ `$sender said: $!param`
     - _chat:_ `!say Awesome!`
     - _bot response_: `@foobar said: Awesome!`
  
