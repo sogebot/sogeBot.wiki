@@ -43,4 +43,6 @@ These `eval` snippets are working with custom commands responses
 **response 2 (if you want quiet command):** `(eval return '(!!testvariable ' + (parseInt('$_test', 10)+1) + ')')`
 
 #### Shoutout command
-tbd
+**command:** `!shoutout`
+
+**response:** `Shoutout to $param! Playing (stream|$param|game) - (stream|$param|title) for (stream|$param|viewers) viewers!`
