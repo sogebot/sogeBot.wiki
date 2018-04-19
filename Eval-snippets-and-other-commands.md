@@ -11,7 +11,7 @@ These `eval` snippets are working with custom commands responses
 
 **param**: param of command
 
-**users**: *5.10.0* - list of all users in db
+**users**: list of all users in db
 
 ### 8ball game
 **command:** `!8ball`
@@ -27,7 +27,7 @@ These `eval` snippets are working with custom commands responses
 
 **command:** `!love`
 
-**response:** `There is a (random.number-0-to-100)% chance of love between $sender and (param)`
+**response:** `There is a (random.number-0-to-100)% chance of love between $sender and $param`
 
 ### Custom variable increment
 #### Custom variable command
