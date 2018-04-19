@@ -134,6 +134,13 @@ Response filters are usable in notices, custom commands, keywords and text overl
 - _bot example response in chat_: `You just requested some song!`
 - Bot will then send songrequest command for id `!songrequest J73cZQzhPW0` with *muted* songrequest message
 
+## Stream filters
+`(stream|#name|game)` - returns game of `#name` channel, it something went wrong, returns `n/a`
+
+`(stream|#name|title)` - returns title of `#name` channel, it something went wrong, returns `n/a`
+
+`(stream|#name|viewers)` - returns viewers count of `#name` channel, it something went wrong, returns `0`
+
 ## List filters
 `(list.alias)` - will return list of your visible aliases
 
