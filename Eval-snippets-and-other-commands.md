@@ -1,7 +1,7 @@
 These `eval` snippets are working with custom commands responses
 
 #### Available eval variables
-**_**: *5.10.0* - lodash - see https://lodash.com/docs/
+**_**: lodash - see https://lodash.com/docs/
 
 **is**: sender informations - is.subscriber, is.follower, is.mod, is.online
 
@@ -41,3 +41,6 @@ These `eval` snippets are working with custom commands responses
 **response:** `(eval return '(!testvariable ' + (parseInt('$_test', 10)+1) + ')')`
 
 **response 2 (if you want quiet command):** `(eval return '(!!testvariable ' + (parseInt('$_test', 10)+1) + ')')`
+
+#### Shoutout command
+tbd
