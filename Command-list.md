@@ -359,9 +359,11 @@ Song system will serve songrequest list and playlist on specified port in config
 Bets system will work only when Points system is enabled!
 
 #### Commands | MODS
-- !bet open [option option option ...] 
+- !bet open [-timeout 2] -title "Your bet title" option | option | option | ...
     - open a new bet with selected options
-- !bet close [option]                  
+    - timeout before bet lock in minutes, optional, default: 2
+    - title must be in `""`
+- !bet close [index]                  
     - close a bet and select option as winner
 - !bet refund                 
     - close a bet and refund all participants
@@ -369,8 +371,8 @@ Bets system will work only when Points system is enabled!
 #### Commands | VIEWERS
 - !bet                                                  
     - gets an info about bet
-- !bet [option] [amount]                                
-    - bet [amount] of points on [option]
+- !bet [index] [amount]                                
+    - bet [amount] of points on [index]
 
 #### Settings
 - !set betPercentGain [0-100]          
