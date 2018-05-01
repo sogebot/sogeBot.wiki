@@ -23,6 +23,24 @@ Response filters are usable in notices, custom commands, keywords and text overl
 
 `$currentSong` - return current song playing in YTplayer widget
 
+`$latestFollower` - 7.4.0 - Latest Follower
+
+`$latestSubscriber` - 7.4.0 - Latest Subscriber
+
+`$latestTipAmount` - 7.4.0 - Latest Tip (amount)
+
+`$latestTipCurrency` - 7.4.0 - Latest Tip (currency)
+
+`$latestTipMessage` - 7.4.0 - Latest Tip (message)
+
+`$latestTip` - 7.4.0 - Latest Tip (username)
+
+`$latestCheerAmount` - 7.4.0 - Latest Cheer (amount)
+
+`$latestCheerMessage` - 7.4.0 - Latest Cheer (message)
+
+`$latestCheer` - 7.4.0 - Latest Cheer (username)
+
 ## Eval
 `(eval <yourJScode>)` - will evaluate your javascript code - there **must** be return value
 
