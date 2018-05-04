@@ -14,7 +14,10 @@ These `eval` snippets are working with custom commands responses
 **users**: list of all users in db
 
 #### Available eval functions
-**url()** - 7.5.0 - returns loaded snekfetch object - e.g `let api = url('https://jsonplaceholder.typicode.com/posts')`
+###### url()
+  - 7.5.0 - returns loaded snekfetch object 
+  - e.g `let api = url('https://jsonplaceholder.typicode.com/posts')`
+  - https://snekfetch.js.org/?api=snekfetch
 
 ### 8ball game
 **command:** `!8ball`
