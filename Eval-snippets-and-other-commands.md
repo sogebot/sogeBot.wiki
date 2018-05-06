@@ -15,7 +15,7 @@ These `eval` snippets are working with custom commands responses
 
 #### Available eval functions
 ###### url()
-  - 7.5.0 - returns loaded snekfetch response object 
+  - returns loaded snekfetch response object 
   - e.g `let api = url('https://jsonplaceholder.typicode.com/posts')`
   - https://snekfetch.js.org/?api=snekfetch
 
