@@ -87,9 +87,15 @@ Response filters are usable in notices, custom commands, keywords and text overl
     - _command:_ `!mmr`
     - _response:_ `My MMR value is $_mmr`
     - _chat:_ `!mmr 1000` < only for owners and mods
-    - _bot response_: `no response` - bot will silently set mmr variable to 1000
+    - _bot response_: `@soge__, mmr was set to 1000.`
     - _chat:_ `!mmr`
     - _bot response_: `My MMR value is 1000`
+    - _chat:_ `!mmr +` < only for owners and mods
+    - _bot response_: `@soge__, mmr was set to 1001.`
+    - _chat:_ `!mmr -` < only for owners and mods
+    - _bot response_: `@soge__, mmr was set to 1000.`
+
+`($!_#)` - same as variable above, except set message is always silent
 
 `$param` - is required temporary variable (command without param will not show)
   - **example:**
